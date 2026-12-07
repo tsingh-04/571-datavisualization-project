@@ -1,0 +1,1543 @@
+fips,state,county,first_year,last_year
+01001,Alabama,Autauga,1980,1990
+01003,Alabama,Baldwin,2000,2025
+01005,Alabama,Barbour,2003,2006
+01015,Alabama,Calhoun,1990,1998
+01027,Alabama,Clay,1991,2025
+01033,Alabama,Colbert,1990,2019
+01043,Alabama,Cullman,1983,1987
+01049,Alabama,DeKalb,1990,2025
+01051,Alabama,Elmore,1990,2025
+01053,Alabama,Escambia,1990,2007
+01055,Alabama,Etowah,1981,2025
+01059,Alabama,Franklin,1990,1998
+01061,Alabama,Geneva,1994,1998
+01069,Alabama,Houston,1989,2019
+01071,Alabama,Jackson,1990,2005
+01073,Alabama,Jefferson,1980,2025
+01079,Alabama,Lawrence,1992,2025
+01083,Alabama,Limestone,1996,2004
+01089,Alabama,Madison,1980,2025
+01091,Alabama,Marengo,1989,2006
+01097,Alabama,Mobile,1980,2025
+01099,Alabama,Monroe,1980,1982
+01101,Alabama,Montgomery,1986,2025
+01103,Alabama,Morgan,1980,2025
+01109,Alabama,Pike,1990,2006
+01113,Alabama,Russell,1989,2025
+01117,Alabama,Shelby,1986,2025
+01119,Alabama,Sumter,1991,2025
+01121,Alabama,Talladega,1990,2017
+01125,Alabama,Tuscaloosa,1980,2025
+01127,Alabama,Walker,1990,2011
+02013,Alaska,Aleutians East ,2001,2025
+02020,Alaska,Anchorage ,1980,2025
+02050,Alaska,Bethel ,2018,2020
+02068,Alaska,Denali ,1987,2025
+02090,Alaska,Fairbanks North Star ,1980,2025
+02110,Alaska,Juneau ,1986,2025
+02122,Alaska,Kenai Peninsula ,1988,2025
+02130,Alaska,Ketchikan Gateway ,1990,2001
+02170,Alaska,Matanuska-Susitna ,1998,2025
+02185,Alaska,North Slope ,1980,2025
+02188,Alaska,Northwest Arctic ,2004,2004
+02220,Alaska,Sitka ,1988,1993
+02232,Alaska,Skagway-Hoonah-Angoon,2004,2005
+02261,Alaska,Valdez-Cordova ,1980,1981
+02280,Alaska,Wrangell Petersburg,2004,2009
+02290,Alaska,Yukon-Koyukuk ,2008,2015
+04001,Arizona,Apache,1981,2025
+04003,Arizona,Cochise,1980,2025
+04005,Arizona,Coconino,1980,2025
+04007,Arizona,Gila,1985,2025
+04009,Arizona,Graham,1985,2007
+04011,Arizona,Greenlee,1980,1984
+04012,Arizona,La Paz,2005,2025
+04013,Arizona,Maricopa,1980,2025
+04015,Arizona,Mohave,1991,2025
+04017,Arizona,Navajo,1986,2025
+04019,Arizona,Pima,1980,2025
+04021,Arizona,Pinal,1999,2025
+04023,Arizona,Santa Cruz,1985,2025
+04025,Arizona,Yavapai,1980,2025
+04027,Arizona,Yuma,1980,2025
+05001,Arkansas,Arkansas,1985,2025
+05003,Arkansas,Ashley,1989,2025
+05007,Arkansas,Benton,2019,2019
+05009,Arkansas,Boone,1985,1989
+05019,Arkansas,Clark,1990,2025
+05031,Arkansas,Craighead,1989,2019
+05035,Arkansas,Crittenden,1989,2025
+05045,Arkansas,Faulkner,2000,2012
+05051,Arkansas,Garland,1989,2025
+05067,Arkansas,Jackson,2006,2025
+05069,Arkansas,Jefferson,1989,2003
+05089,Arkansas,Marion,1989,2003
+05091,Arkansas,Miller,1989,2003
+05093,Arkansas,Mississippi,1989,2005
+05097,Arkansas,Montgomery,1991,2004
+05101,Arkansas,Newton,1991,2025
+05103,Arkansas,Ouachita,1989,1997
+05107,Arkansas,Phillips,1989,2012
+05113,Arkansas,Polk,1989,2025
+05115,Arkansas,Pope,1989,2012
+05119,Arkansas,Pulaski,1980,2025
+05131,Arkansas,Sebastian,1989,2011
+05139,Arkansas,Union,1989,2025
+05141,Arkansas,Van Buren,2010,2011
+05143,Arkansas,Washington,1989,2025
+05145,Arkansas,White,1989,2011
+06001,California,Alameda,1980,2024
+06003,California,Alpine,2011,2016
+06005,California,Amador,1992,2025
+06007,California,Butte,1980,2025
+06009,California,Calaveras,1994,2025
+06011,California,Colusa,1980,2025
+06013,California,Contra Costa,1980,2024
+06015,California,Del Norte,1987,2025
+06017,California,El Dorado,1980,2025
+06019,California,Fresno,1980,2025
+06021,California,Glenn,1980,2025
+06023,California,Humboldt,1986,2025
+06025,California,Imperial,1980,2025
+06027,California,Inyo,1980,2025
+06029,California,Kern,1980,2025
+06031,California,Kings,1980,2025
+06033,California,Lake,1980,2025
+06035,California,Lassen,1996,2001
+06037,California,Los Angeles,1980,2025
+06039,California,Madera,1981,2025
+06041,California,Marin,1980,2025
+06043,California,Mariposa,1986,2025
+06045,California,Mendocino,1980,2025
+06047,California,Merced,1982,2025
+06049,California,Modoc,1994,2003
+06051,California,Mono,1980,2025
+06053,California,Monterey,1980,2025
+06055,California,Napa,1980,2021
+06057,California,Nevada,1990,2025
+06059,California,Orange,1980,2025
+06061,California,Placer,1980,2025
+06063,California,Plumas,1986,2025
+06065,California,Riverside,1980,2025
+06067,California,Sacramento,1980,2025
+06069,California,San Benito,1980,2025
+06071,California,San Bernardino,1980,2025
+06073,California,San Diego,1980,2025
+06075,California,San Francisco,1980,2024
+06077,California,San Joaquin,1980,2025
+06079,California,San Luis Obispo,1980,2025
+06081,California,San Mateo,1980,2024
+06083,California,Santa Barbara,1980,2025
+06085,California,Santa Clara,1980,2024
+06087,California,Santa Cruz,1980,2025
+06089,California,Shasta,1980,2025
+06091,California,Sierra,1996,2000
+06093,California,Siskiyou,1981,2025
+06095,California,Solano,1980,2025
+06097,California,Sonoma,1980,2025
+06099,California,Stanislaus,1980,2025
+06101,California,Sutter,1980,2025
+06103,California,Tehama,1986,2025
+06105,California,Trinity,1987,2025
+06107,California,Tulare,1980,2025
+06109,California,Tuolumne,1980,2025
+06111,California,Ventura,1980,2025
+06113,California,Yolo,1980,2025
+06115,California,Yuba,1988,1991
+08001,Colorado,Adams,1980,2025
+08003,Colorado,Alamosa,1988,2025
+08005,Colorado,Arapahoe,1980,2025
+08007,Colorado,Archuleta,1985,2025
+08013,Colorado,Boulder,1980,2025
+08015,Colorado,Chaffee,2009,2025
+08019,Colorado,Clear Creek,2007,2025
+08029,Colorado,Delta,1988,2025
+08031,Colorado,Denver,1980,2025
+08035,Colorado,Douglas,1989,2025
+08037,Colorado,Eagle,1985,2001
+08039,Colorado,Elbert,1999,2011
+08041,Colorado,El Paso,1980,2025
+08043,Colorado,Fremont,1987,2025
+08045,Colorado,Garfield,1985,2025
+08047,Colorado,Gilpin,2019,2025
+08049,Colorado,Grand,2015,2025
+08051,Colorado,Gunnison,1985,2025
+08057,Colorado,Jackson,1994,2025
+08059,Colorado,Jefferson,1980,2025
+08067,Colorado,La Plata,1990,2025
+08069,Colorado,Larimer,1980,2025
+08073,Colorado,Lincoln,1990,1992
+08075,Colorado,Logan,1990,2009
+08077,Colorado,Mesa,1980,2025
+08081,Colorado,Moffat,2011,2018
+08083,Colorado,Montezuma,1988,2025
+08085,Colorado,Montrose,1995,2018
+08087,Colorado,Morgan,2009,2009
+08093,Colorado,Park,2007,2025
+08097,Colorado,Pitkin,1988,2025
+08099,Colorado,Prowers,1985,2025
+08101,Colorado,Pueblo,1980,2025
+08103,Colorado,Rio Blanco,2010,2024
+08107,Colorado,Routt,1985,2025
+08111,Colorado,San Juan,1988,2025
+08113,Colorado,San Miguel,1985,2025
+08117,Colorado,Summit,1992,2012
+08119,Colorado,Teller,1994,2018
+08123,Colorado,Weld,1980,2025
+09001,Connecticut,Fairfield,1980,2025
+09003,Connecticut,Hartford,1980,2025
+09005,Connecticut,Litchfield,1980,2025
+09007,Connecticut,Middlesex,1980,2025
+09009,Connecticut,New Haven,1980,2025
+09011,Connecticut,New London,1981,2025
+09013,Connecticut,Tolland,1980,2025
+09015,Connecticut,Windham,1988,2025
+10001,Delaware,Kent,1980,2025
+10003,Delaware,New Castle,1980,2025
+10005,Delaware,Sussex,1980,2025
+11001,District Of Columbia,District of Columbia,1980,2025
+12001,Florida,Alachua,1980,2025
+12003,Florida,Baker,1996,2025
+12005,Florida,Bay,1992,2025
+12009,Florida,Brevard,1988,2025
+12011,Florida,Broward,1980,2025
+12017,Florida,Citrus,1993,2025
+12021,Florida,Collier,1995,2025
+12023,Florida,Columbia,2000,2025
+12031,Florida,Duval,1980,2025
+12033,Florida,Escambia,1980,2025
+12035,Florida,Flagler,2011,2025
+12045,Florida,Gulf,1992,1999
+12047,Florida,Hamilton,1993,2025
+12055,Florida,Highlands,2001,2025
+12057,Florida,Hillsborough,1980,2025
+12059,Florida,Holmes,1996,2025
+12061,Florida,Indian River,2001,2025
+12069,Florida,Lake,1997,2025
+12071,Florida,Lee,1980,2025
+12073,Florida,Leon,1980,2025
+12077,Florida,Liberty,1990,2025
+12081,Florida,Manatee,1980,2025
+12083,Florida,Marion,1998,2025
+12085,Florida,Martin,1996,2025
+12086,Florida,Miami-Dade,1980,2025
+12087,Florida,Monroe,1997,2001
+12089,Florida,Nassau,1993,2020
+12091,Florida,Okaloosa,1992,2025
+12095,Florida,Orange,1980,2025
+12097,Florida,Osceola,1993,2025
+12099,Florida,Palm Beach,1980,2025
+12101,Florida,Pasco,1992,2025
+12103,Florida,Pinellas,1980,2025
+12105,Florida,Polk,1992,2025
+12107,Florida,Putnam,1993,2025
+12109,Florida,St. Johns,1983,1998
+12111,Florida,St. Lucie,1995,2025
+12113,Florida,Santa Rosa,2000,2025
+12115,Florida,Sarasota,1983,2025
+12117,Florida,Seminole,1980,2025
+12127,Florida,Volusia,1992,2025
+12129,Florida,Wakulla,2000,2025
+13021,Georgia,Bibb,1996,2025
+13049,Georgia,Charlton,1991,2025
+13051,Georgia,Chatham,1983,2025
+13055,Georgia,Chattooga,1990,2024
+13057,Georgia,Cherokee,1999,2001
+13059,Georgia,Clarke,1999,2025
+13063,Georgia,Clayton,1999,2025
+13067,Georgia,Cobb,1999,2025
+13069,Georgia,Coffee,2003,2025
+13073,Georgia,Columbia,2005,2024
+13077,Georgia,Coweta,1999,2017
+13085,Georgia,Dawson,1987,2025
+13089,Georgia,DeKalb,1980,2025
+13095,Georgia,Dougherty,1996,2025
+13097,Georgia,Douglas,1987,2025
+13105,Georgia,Elbert,1994,1996
+13111,Georgia,Fannin,1994,1999
+13113,Georgia,Fayette,1998,2008
+13115,Georgia,Floyd,1997,2025
+13121,Georgia,Fulton,1980,2025
+13127,Georgia,Glynn,1995,2025
+13135,Georgia,Gwinnett,1995,2025
+13139,Georgia,Hall,1999,2025
+13151,Georgia,Henry,1999,2025
+13153,Georgia,Houston,2000,2025
+13185,Georgia,Lowndes,2000,2025
+13191,Georgia,McIntosh,1987,1992
+13213,Georgia,Murray,2000,2025
+13215,Georgia,Muscogee,1980,2025
+13223,Georgia,Paulding,1980,2017
+13231,Georgia,Pike,1990,2025
+13245,Georgia,Richmond,1989,2025
+13247,Georgia,Rockdale,1980,2025
+13255,Georgia,Spalding,1990,2008
+13261,Georgia,Sumter,1988,2024
+13295,Georgia,Walker,1997,2025
+13297,Georgia,Walton,2005,2008
+13303,Georgia,Washington,1991,2025
+13319,Georgia,Wilkinson,1999,2016
+15001,Hawaii,Hawaii,1987,2025
+15003,Hawaii,Honolulu,1980,2025
+15007,Hawaii,Kauai,1985,2022
+15009,Hawaii,Maui,1987,2025
+16001,Idaho,Ada,1980,2025
+16005,Idaho,Bannock,1986,2025
+16009,Idaho,Benewah,2000,2025
+16011,Idaho,Bingham,2000,2005
+16013,Idaho,Blaine,1990,2025
+16015,Idaho,Boise,2003,2025
+16017,Idaho,Bonner,1986,2025
+16019,Idaho,Bonneville,1989,2025
+16021,Idaho,Boundary,1999,2024
+16023,Idaho,Butte,1992,2025
+16027,Idaho,Canyon,1993,2025
+16029,Idaho,Caribou,1986,2004
+16031,Idaho,Cassia,2010,2011
+16035,Idaho,Clearwater,1988,1991
+16037,Idaho,Custer,1994,2025
+16039,Idaho,Elmore,2001,2005
+16041,Idaho,Franklin,2004,2025
+16045,Idaho,Gem,2004,2006
+16049,Idaho,Idaho,2003,2025
+16053,Idaho,Jerome,2015,2020
+16055,Idaho,Kootenai,1986,2025
+16057,Idaho,Latah,1987,2025
+16059,Idaho,Lemhi,1990,2025
+16061,Idaho,Lewis,1991,2001
+16065,Idaho,Madison,1994,1999
+16067,Idaho,Minidoka,1995,2001
+16069,Idaho,Nez Perce,1986,2025
+16077,Idaho,Power,1996,2010
+16079,Idaho,Shoshone,1986,2025
+16083,Idaho,Twin Falls,1986,2025
+16085,Idaho,Valley,2003,2025
+17001,Illinois,Adams,1980,2025
+17019,Illinois,Champaign,1980,2025
+17023,Illinois,Clark,2001,2025
+17029,Illinois,Coles,1988,1997
+17031,Illinois,Cook,1980,2025
+17033,Illinois,Crawford,1980,1981
+17043,Illinois,DuPage,1980,2025
+17049,Illinois,Effingham,1981,2025
+17065,Illinois,Hamilton,1997,2025
+17077,Illinois,Jackson,1989,2010
+17083,Illinois,Jersey,1988,2025
+17085,Illinois,Jo Daviess,1994,2025
+17089,Illinois,Kane,1980,2025
+17091,Illinois,Kankakee,1981,1986
+17097,Illinois,Lake,1980,2025
+17099,Illinois,La Salle,1980,2010
+17105,Illinois,Livingston,1988,1992
+17107,Illinois,Logan,1990,1992
+17111,Illinois,McHenry,1980,2025
+17113,Illinois,McLean,2000,2025
+17115,Illinois,Macon,1980,2025
+17117,Illinois,Macoupin,1980,2025
+17119,Illinois,Madison,1980,2025
+17133,Illinois,Monroe,1980,1990
+17143,Illinois,Peoria,1980,2025
+17157,Illinois,Randolph,1989,2025
+17161,Illinois,Rock Island,1980,2025
+17163,Illinois,Saint Clair,1980,2025
+17167,Illinois,Sangamon,1980,2025
+17179,Illinois,Tazewell,1991,1998
+17197,Illinois,Will,1980,2025
+17199,Illinois,Williamson,1980,1986
+17201,Illinois,Winnebago,1980,2025
+18003,Indiana,Allen,1980,2025
+18005,Indiana,Bartholomew,1989,2025
+18011,Indiana,Boone,2000,2025
+18013,Indiana,Brown,2014,2025
+18015,Indiana,Carroll,1989,2025
+18019,Indiana,Clark,1980,2025
+18027,Indiana,Daviess,1993,2003
+18029,Indiana,Dearborn,1983,1997
+18033,Indiana,DeKalb,1989,2001
+18035,Indiana,Delaware,1989,2025
+18037,Indiana,Dubois,1984,2025
+18039,Indiana,Elkhart,1992,2025
+18043,Indiana,Floyd,1988,2025
+18051,Indiana,Gibson,1999,2011
+18055,Indiana,Greene,2000,2025
+18057,Indiana,Hamilton,1985,2025
+18059,Indiana,Hancock,1980,2015
+18063,Indiana,Hendricks,1998,2025
+18065,Indiana,Henry,2000,2025
+18067,Indiana,Howard,1999,2025
+18069,Indiana,Huntington,1990,2019
+18071,Indiana,Jackson,2000,2019
+18073,Indiana,Jasper,1980,2001
+18077,Indiana,Jefferson,1980,1987
+18081,Indiana,Johnson,1987,2017
+18083,Indiana,Knox,1984,2025
+18085,Indiana,Kosciusko,1980,2003
+18089,Indiana,Lake,1980,2025
+18091,Indiana,LaPorte,1990,2025
+18093,Indiana,Lawrence,1993,1997
+18095,Indiana,Madison,1989,2025
+18097,Indiana,Marion,1980,2025
+18105,Indiana,Monroe,2009,2025
+18107,Indiana,Montgomery,1988,2015
+18109,Indiana,Morgan,1984,2019
+18123,Indiana,Perry,1997,2025
+18127,Indiana,Porter,1980,2025
+18129,Indiana,Posey,1980,2025
+18133,Indiana,Putnam,2000,2005
+18141,Indiana,St. Joseph,1980,2025
+18145,Indiana,Shelby,2000,2025
+18147,Indiana,Spencer,1980,2025
+18153,Indiana,Sullivan,1980,2020
+18155,Indiana,Switzerland,1991,1992
+18157,Indiana,Tippecanoe,1985,2025
+18163,Indiana,Vanderburgh,1980,2025
+18165,Indiana,Vermillion,1988,1998
+18167,Indiana,Vigo,1980,2025
+18169,Indiana,Wabash,1988,2025
+18173,Indiana,Warrick,1987,2025
+18175,Indiana,Washington,1988,2010
+18177,Indiana,Wayne,1984,2001
+18183,Indiana,Whitley,2001,2025
+19013,Iowa,Black Hawk,1991,2025
+19017,Iowa,Bremer,2000,2025
+19033,Iowa,Cerro Gordo,1985,2023
+19045,Iowa,Clinton,1985,2025
+19055,Iowa,Delaware,1987,2017
+19061,Iowa,Dubuque,1980,1988
+19063,Iowa,Emmet,1996,2004
+19085,Iowa,Harrison,1997,2025
+19103,Iowa,Johnson,1980,2025
+19111,Iowa,Lee,2001,2023
+19113,Iowa,Linn,1980,2025
+19121,Iowa,Madison,1980,1985
+19137,Iowa,Montgomery,2003,2025
+19139,Iowa,Muscatine,1996,2025
+19147,Iowa,Palo Alto,1997,2025
+19153,Iowa,Polk,1980,2025
+19155,Iowa,Pottawattamie,1985,2025
+19163,Iowa,Scott,1980,2025
+19169,Iowa,Story,1997,2016
+19171,Iowa,Tama,2010,2011
+19175,Iowa,Union,1996,1997
+19177,Iowa,Van Buren,1991,2025
+19181,Iowa,Warren,1997,2017
+19187,Iowa,Webster,2025,2025
+19193,Iowa,Woodbury,1980,2025
+19197,Iowa,Wright,2003,2009
+20013,Kansas,Brown,2003,2011
+20017,Kansas,Chase,2003,2025
+20029,Kansas,Cloud,1985,1997
+20045,Kansas,Douglas,2003,2025
+20057,Kansas,Ford,1985,2025
+20071,Kansas,Greeley,1995,1997
+20087,Kansas,Jefferson,1982,1987
+20091,Kansas,Johnson,1980,2025
+20093,Kansas,Kearny,1996,1997
+20103,Kansas,Leavenworth,2003,2025
+20107,Kansas,Linn,1998,2014
+20121,Kansas,Miami,1996,1997
+20125,Kansas,Montgomery,1990,2009
+20129,Kansas,Morton,1994,1997
+20133,Kansas,Neosho,1988,2025
+20145,Kansas,Pawnee,1996,1997
+20161,Kansas,Riley,2003,2013
+20173,Kansas,Sedgwick,1980,2025
+20177,Kansas,Shawnee,1988,2025
+20181,Kansas,Sherman,1985,2025
+20191,Kansas,Sumner,1999,2025
+20195,Kansas,Trego,2000,2025
+20209,Kansas,Wyandotte,1980,2025
+21013,Kentucky,Bell,1988,2025
+21015,Kentucky,Boone,1980,2025
+21019,Kentucky,Boyd,1980,2025
+21021,Kentucky,Boyle,1980,1980
+21029,Kentucky,Bullitt,1980,2025
+21035,Kentucky,Calloway,1980,1983
+21037,Kentucky,Campbell,1980,2025
+21043,Kentucky,Carter,1983,2025
+21047,Kentucky,Christian,1993,2025
+21049,Kentucky,Clark,1980,1983
+21051,Kentucky,Clay,1981,1983
+21059,Kentucky,Daviess,1980,2025
+21061,Kentucky,Edmonson,1984,2025
+21067,Kentucky,Fayette,1980,2025
+21071,Kentucky,Floyd,1981,1999
+21073,Kentucky,Franklin,1999,2011
+21075,Kentucky,Fulton,1981,1983
+21083,Kentucky,Graves,1991,2004
+21089,Kentucky,Greenup,1981,2025
+21091,Kentucky,Hancock,1980,2025
+21093,Kentucky,Hardin,1980,2025
+21095,Kentucky,Harlan,1991,2004
+21101,Kentucky,Henderson,1980,2019
+21103,Kentucky,Henry,1981,1983
+21107,Kentucky,Hopkins,1980,1983
+21111,Kentucky,Jefferson,1980,2025
+21113,Kentucky,Jessamine,1991,2025
+21117,Kentucky,Kenton,1980,2010
+21123,Kentucky,Larue,2007,2007
+21125,Kentucky,Laurel,2003,2006
+21127,Kentucky,Lawrence,1986,1999
+21139,Kentucky,Livingston,1981,2025
+21141,Kentucky,Logan,1981,1983
+21145,Kentucky,McCracken,1980,2025
+21149,Kentucky,McLean,1991,2005
+21151,Kentucky,Madison,1988,2017
+21157,Kentucky,Marshall,1991,2014
+21161,Kentucky,Mason,1985,1986
+21167,Kentucky,Mercer,1980,1983
+21169,Kentucky,Metcalfe,1981,1983
+21175,Kentucky,Morgan,1993,2025
+21177,Kentucky,Muhlenberg,1980,2001
+21183,Kentucky,Ohio,1980,2010
+21185,Kentucky,Oldham,1981,2025
+21191,Kentucky,Pendleton,1981,1983
+21193,Kentucky,Perry,1988,2025
+21195,Kentucky,Pike,1988,2025
+21199,Kentucky,Pulaski,1980,2025
+21209,Kentucky,Scott,1993,2004
+21213,Kentucky,Simpson,1991,2025
+21221,Kentucky,Trigg,1981,2022
+21223,Kentucky,Trimble,1980,1983
+21227,Kentucky,Warren,1982,2025
+21229,Kentucky,Washington,1990,2025
+21235,Kentucky,Whitley,1991,2001
+22005,Louisiana,Ascension,1983,2025
+22011,Louisiana,Beauregard,1983,2005
+22015,Louisiana,Bossier,1980,2025
+22017,Louisiana,Caddo,1981,2025
+22019,Louisiana,Calcasieu,1980,2025
+22029,Louisiana,Concordia,1999,2006
+22033,Louisiana,East Baton Rouge,1980,2025
+22043,Louisiana,Grant,1980,2005
+22047,Louisiana,Iberville,1980,2025
+22049,Louisiana,Jackson,1993,1995
+22051,Louisiana,Jefferson,1982,2025
+22055,Louisiana,Lafayette,1983,2025
+22057,Louisiana,Lafourche,1983,2025
+22063,Louisiana,Livingston,1992,2025
+22071,Louisiana,Orleans,1980,2025
+22073,Louisiana,Ouachita,1981,2025
+22075,Louisiana,Plaquemines,2000,2005
+22077,Louisiana,Pointe Coupee,1983,2025
+22079,Louisiana,Rapides,1989,2025
+22087,Louisiana,St. Bernard,1981,2025
+22089,Louisiana,St. Charles,1980,2014
+22093,Louisiana,St. James,1983,2025
+22095,Louisiana,St. John the Baptist,1980,2025
+22099,Louisiana,St. Martin,2015,2025
+22101,Louisiana,St. Mary,1983,2005
+22103,Louisiana,St. Tammany,2005,2025
+22105,Louisiana,Tangipahoa,1999,2025
+22109,Louisiana,Terrebonne,2000,2025
+22121,Louisiana,West Baton Rouge,1983,2025
+22127,Louisiana,Winn,2001,2010
+23001,Maine,Androscoggin,1980,2025
+23003,Maine,Aroostook,1980,2025
+23005,Maine,Cumberland,1980,2025
+23007,Maine,Franklin,1981,2017
+23009,Maine,Hancock,1982,2025
+23011,Maine,Kennebec,1980,2025
+23013,Maine,Knox,1986,2025
+23015,Maine,Lincoln,1984,1985
+23017,Maine,Oxford,1981,2025
+23019,Maine,Penobscot,1980,2025
+23021,Maine,Piscataquis,1993,2011
+23023,Maine,Sagadahoc,1990,2025
+23025,Maine,Somerset,1988,1996
+23027,Maine,Waldo,1985,1985
+23029,Maine,Washington,1984,2025
+23031,Maine,York,1982,2025
+23901,Maine,MOBILE MONITORS,1993,2004
+24001,Maryland,Allegany,1980,1998
+24003,Maryland,Anne Arundel,1980,2025
+24005,Maryland,Baltimore,1980,2025
+24009,Maryland,Calvert,1996,2025
+24013,Maryland,Carroll,1983,2025
+24015,Maryland,Cecil,1980,2025
+24017,Maryland,Charles,1984,2025
+24019,Maryland,Dorchester,1995,2025
+24021,Maryland,Frederick,1980,2025
+24023,Maryland,Garrett,1992,2025
+24025,Maryland,Harford,1980,2025
+24027,Maryland,Howard,1980,2025
+24029,Maryland,Kent,1989,2025
+24031,Maryland,Montgomery,1980,2025
+24033,Maryland,Prince George's,1980,2025
+24043,Maryland,Washington,1980,2025
+24045,Maryland,Wicomico,1984,2001
+24047,Maryland,Worcester,2007,2010
+24510,Maryland,Baltimore (City),1980,2025
+25001,Massachusetts,Barnstable,1987,2025
+25003,Massachusetts,Berkshire,1980,2025
+25005,Massachusetts,Bristol,1980,2025
+25007,Massachusetts,Dukes,2003,2025
+25009,Massachusetts,Essex,1980,2025
+25011,Massachusetts,Franklin,1980,2025
+25013,Massachusetts,Hampden,1980,2025
+25015,Massachusetts,Hampshire,1981,2025
+25017,Massachusetts,Middlesex,1980,2025
+25021,Massachusetts,Norfolk,1980,2025
+25023,Massachusetts,Plymouth,1987,2025
+25025,Massachusetts,Suffolk,1980,2025
+25027,Massachusetts,Worcester,1980,2025
+26005,Michigan,Allegan,1990,2025
+26007,Michigan,Alpena,1986,2001
+26017,Michigan,Bay,1980,2025
+26019,Michigan,Benzie,1991,2025
+26021,Michigan,Berrien,1991,2025
+26025,Michigan,Calhoun,1985,2001
+26027,Michigan,Cass,1980,2025
+26031,Michigan,Cheboygan,1992,1994
+26033,Michigan,Chippewa,2001,2019
+26037,Michigan,Clinton,1980,2025
+26041,Michigan,Delta,1991,1993
+26043,Michigan,Dickinson,1984,2006
+26047,Michigan,Emmet,2009,2009
+26049,Michigan,Genesee,1980,2025
+26055,Michigan,Grand Traverse,1999,2001
+26057,Michigan,Gratiot,1990,1994
+26061,Michigan,Houghton,1987,1991
+26063,Michigan,Huron,1980,2025
+26065,Michigan,Ingham,1980,2025
+26071,Michigan,Iron,2005,2006
+26077,Michigan,Kalamazoo,1991,2025
+26081,Michigan,Kent,1980,2025
+26083,Michigan,Keweenaw,1988,2025
+26089,Michigan,Leelanau,2003,2008
+26091,Michigan,Lenawee,1993,2025
+26099,Michigan,Macomb,1980,2025
+26101,Michigan,Manistee,1990,2025
+26103,Michigan,Marquette,1980,2025
+26105,Michigan,Mason,1989,2025
+26107,Michigan,Mecosta,1996,1996
+26111,Michigan,Midland,1988,1994
+26113,Michigan,Missaukee,1998,2025
+26115,Michigan,Monroe,1987,2024
+26117,Michigan,Montcalm,1991,1991
+26119,Michigan,Montmorency,1989,1990
+26121,Michigan,Muskegon,1980,2025
+26125,Michigan,Oakland,1980,2025
+26127,Michigan,Oceana,1991,1991
+26131,Michigan,Ontonagon,1999,1999
+26133,Michigan,Osceola,1983,1984
+26135,Michigan,Oscoda,1983,1984
+26139,Michigan,Ottawa,1988,2025
+26141,Michigan,Presque Isle,2007,2007
+26143,Michigan,Roscommon,1996,1996
+26145,Michigan,Saginaw,1980,2005
+26147,Michigan,St. Clair,1980,2025
+26151,Michigan,Sanilac,1992,1994
+26153,Michigan,Schoolcraft,1999,2025
+26157,Michigan,Tuscola,1990,2025
+26159,Michigan,Van Buren,1991,1996
+26161,Michigan,Washtenaw,1980,2025
+26163,Michigan,Wayne,1980,2025
+26165,Michigan,Wexford,2000,2025
+27003,Minnesota,Anoka,1980,2025
+27005,Minnesota,Becker,2005,2025
+27007,Minnesota,Beltrami,1989,2025
+27013,Minnesota,Blue Earth,1980,2025
+27017,Minnesota,Carlton,1988,2025
+27021,Minnesota,Cass,2003,2025
+27027,Minnesota,Clay,1998,1999
+27031,Minnesota,Cook,2006,2025
+27035,Minnesota,Crow Wing,2000,2025
+27037,Minnesota,Dakota,1980,2025
+27041,Minnesota,Douglas,1996,2001
+27047,Minnesota,Freeborn,1999,2001
+27049,Minnesota,Goodhue,1996,2025
+27053,Minnesota,Hennepin,1980,2025
+27057,Minnesota,Hubbard,1989,1989
+27061,Minnesota,Itasca,2000,2001
+27067,Minnesota,Kandiyohi,2000,2003
+27071,Minnesota,Koochiching,1985,1997
+27075,Minnesota,Lake,1980,2025
+27083,Minnesota,Lyon,2005,2025
+27085,Minnesota,McLeod,1999,2000
+27095,Minnesota,Mille Lacs,1997,2025
+27097,Minnesota,Morrison,1996,1997
+27103,Minnesota,Nicollet,2000,2001
+27109,Minnesota,Olmsted,1980,2025
+27111,Minnesota,Otter Tail,1997,2000
+27115,Minnesota,Pine,1996,2025
+27117,Minnesota,Pipestone,1996,1997
+27123,Minnesota,Ramsey,1980,2025
+27133,Minnesota,Rock,2003,2015
+27135,Minnesota,Roseau,1997,1998
+27137,Minnesota,Saint Louis,1980,2025
+27139,Minnesota,Scott,2000,2025
+27141,Minnesota,Sherburne,1980,1998
+27145,Minnesota,Stearns,1985,2025
+27151,Minnesota,Swift,1998,1999
+27163,Minnesota,Washington,1980,2025
+27169,Minnesota,Winona,1998,2025
+27171,Minnesota,Wright,1987,2025
+27173,Minnesota,Yellow Medicine,1997,1998
+28001,Mississippi,Adams,1987,2011
+28003,Mississippi,Alcorn,2001,2001
+28011,Mississippi,Bolivar,1999,2025
+28019,Mississippi,Choctaw,1996,1997
+28027,Mississippi,Coahoma,1991,1999
+28033,Mississippi,DeSoto,1980,2025
+28035,Mississippi,Forrest,1999,2025
+28037,Mississippi,Franklin,1993,1995
+28043,Mississippi,Grenada,2003,2018
+28045,Mississippi,Hancock,1987,2025
+28047,Mississippi,Harrison,1999,2025
+28049,Mississippi,Hinds,1980,2025
+28059,Mississippi,Jackson,1984,2025
+28067,Mississippi,Jones,1991,2012
+28073,Mississippi,Lamar,1987,1993
+28075,Mississippi,Lauderdale,1987,2025
+28081,Mississippi,Lee,1989,2025
+28087,Mississippi,Lowndes,1987,2009
+28089,Mississippi,Madison,1980,2004
+28093,Mississippi,Marshall,2004,2005
+28107,Mississippi,Panola,1998,1999
+28109,Mississippi,Pearl River,2000,2005
+28121,Mississippi,Rankin,1999,2005
+28123,Mississippi,Scott,1999,2005
+28125,Mississippi,Sharkey,1993,1997
+28149,Mississippi,Warren,1987,2005
+28151,Mississippi,Washington,1991,1999
+28155,Mississippi,Webster,2007,2008
+28161,Mississippi,Yalobusha,1990,2025
+29003,Missouri,Andrew,2009,2025
+29005,Missouri,Atchison,1987,1988
+29007,Missouri,Audrain,1985,1998
+29019,Missouri,Boone,1987,2025
+29021,Missouri,Buchanan,1985,2025
+29027,Missouri,Callaway,2009,2025
+29037,Missouri,Cass,1983,2025
+29039,Missouri,Cedar,1998,2025
+29043,Missouri,Christian,1994,1997
+29047,Missouri,Clay,1980,2025
+29049,Missouri,Clinton,2004,2025
+29051,Missouri,Cole,1994,1995
+29053,Missouri,Cooper,2003,2006
+29077,Missouri,Greene,1980,2025
+29091,Missouri,Howell,1996,2001
+29095,Missouri,Jackson,1980,2025
+29097,Missouri,Jasper,1999,2025
+29099,Missouri,Jefferson,1981,2025
+29113,Missouri,Lincoln,1999,2025
+29123,Missouri,Madison,1980,1984
+29125,Missouri,Maries,2001,2004
+29127,Missouri,Marion,1985,1996
+29129,Missouri,Mercer,2000,2004
+29137,Missouri,Monroe,1987,2025
+29157,Missouri,Perry,2004,2025
+29165,Missouri,Platte,1980,2005
+29183,Missouri,Saint Charles,1980,2025
+29186,Missouri,Sainte Genevieve,1996,2025
+29189,Missouri,Saint Louis,1980,2025
+29207,Missouri,Stoddard,2000,2025
+29211,Missouri,Sullivan,2001,2001
+29213,Missouri,Taney,1993,2025
+29215,Missouri,Texas,1991,1992
+29510,Missouri,St. Louis City,1980,2025
+30001,Montana,Beaverhead,2023,2025
+30003,Montana,Big Horn,1991,2008
+30005,Montana,Blaine,1990,1993
+30007,Montana,Broadwater,1989,1997
+30013,Montana,Cascade,1980,2024
+30017,Montana,Custer,2022,2025
+30021,Montana,Dawson,2024,2025
+30023,Montana,Deer Lodge,1980,1992
+30027,Montana,Fergus,1988,2025
+30029,Montana,Flathead,1985,2025
+30031,Montana,Gallatin,1985,2025
+30035,Montana,Glacier,1994,2025
+30041,Montana,Hill,2023,2025
+30043,Montana,Jefferson,1986,2008
+30047,Montana,Lake,1985,2025
+30049,Montana,Lewis and Clark,1985,2025
+30053,Montana,Lincoln,1985,2025
+30055,Montana,McCone,2004,2005
+30057,Montana,Madison,1989,2003
+30063,Montana,Missoula,1980,2025
+30065,Montana,Musselshell,2003,2003
+30067,Montana,Park,1988,1997
+30071,Montana,Phillips,1990,2025
+30075,Montana,Powder River,2010,2023
+30077,Montana,Powell,1985,2025
+30081,Montana,Ravalli,1986,2025
+30083,Montana,Richland,2008,2025
+30085,Montana,Roosevelt,1992,2025
+30087,Montana,Rosebud,1980,2025
+30089,Montana,Sanders,1985,2025
+30091,Montana,Sheridan,1999,2025
+30093,Montana,Silver Bow,1980,2025
+30095,Montana,Stillwater,1988,2001
+30097,Montana,Sweet Grass,1988,2006
+30099,Montana,Teton,2024,2025
+30111,Montana,Yellowstone,1980,2025
+31001,Nebraska,Adams,1987,1996
+31019,Nebraska,Buffalo,1988,1998
+31025,Nebraska,Cass,1985,2025
+31027,Nebraska,Cedar,1999,2001
+31031,Nebraska,Cherry,1999,2001
+31041,Nebraska,Custer,1980,1980
+31043,Nebraska,Dakota,1980,1981
+31047,Nebraska,Dawson,1991,2016
+31049,Nebraska,Deuel,1999,2001
+31055,Nebraska,Douglas,1980,2025
+31067,Nebraska,Gage,1994,2025
+31069,Nebraska,Garden,2003,2015
+31079,Nebraska,Hall,1994,2025
+31107,Nebraska,Knox,2006,2025
+31109,Nebraska,Lancaster,1980,2025
+31111,Nebraska,Lincoln,1999,2005
+31127,Nebraska,Nemaha,1994,1995
+31131,Nebraska,Otoe,1985,1998
+31153,Nebraska,Sarpy,1995,2025
+31157,Nebraska,Scotts Bluff,1988,2025
+31165,Nebraska,Sioux,2007,2025
+31171,Nebraska,Thomas,2003,2025
+31173,Nebraska,Thurston,2003,2008
+31177,Nebraska,Washington,1999,2025
+32001,Nevada,Churchill,1993,2025
+32003,Nevada,Clark,1980,2025
+32005,Nevada,Douglas,1981,2025
+32007,Nevada,Elko,1988,2025
+32015,Nevada,Lander,1985,2001
+32019,Nevada,Lyon,2007,2025
+32021,Nevada,Mineral,2003,2013
+32023,Nevada,Nye,2003,2025
+32027,Nevada,Pershing,1993,1998
+32031,Nevada,Washoe,1980,2025
+32033,Nevada,White Pine,1992,2025
+32510,Nevada,Carson City,1981,2025
+33001,New Hampshire,Belknap,1996,2025
+33003,New Hampshire,Carroll,1996,2001
+33005,New Hampshire,Cheshire,1980,2025
+33007,New Hampshire,Coos,1980,2025
+33009,New Hampshire,Grafton,1990,2025
+33011,New Hampshire,Hillsborough,1980,2025
+33013,New Hampshire,Merrimack,1985,2025
+33015,New Hampshire,Rockingham,1980,2025
+33017,New Hampshire,Strafford,1990,2003
+33019,New Hampshire,Sullivan,1990,2008
+34001,New Jersey,Atlantic,1980,2025
+34003,New Jersey,Bergen,1980,2025
+34005,New Jersey,Burlington,1980,2009
+34007,New Jersey,Camden,1980,2025
+34009,New Jersey,Cape May,1980,1982
+34011,New Jersey,Cumberland,1980,2025
+34013,New Jersey,Essex,1980,2022
+34015,New Jersey,Gloucester,1980,2025
+34017,New Jersey,Hudson,1980,2025
+34019,New Jersey,Hunterdon,1980,2025
+34021,New Jersey,Mercer,1980,2025
+34023,New Jersey,Middlesex,1980,2025
+34025,New Jersey,Monmouth,1980,2025
+34027,New Jersey,Morris,1980,2025
+34029,New Jersey,Ocean,1980,2025
+34031,New Jersey,Passaic,1980,2025
+34033,New Jersey,Salem,1980,1983
+34035,New Jersey,Somerset,1980,1983
+34039,New Jersey,Union,1980,2025
+34041,New Jersey,Warren,1980,2025
+35001,New Mexico,Bernalillo,1980,2025
+35003,New Mexico,Catron,1984,2025
+35005,New Mexico,Chaves,1989,2025
+35006,New Mexico,Cibola,1994,1996
+35013,New Mexico,Dona Ana,1980,2025
+35015,New Mexico,Eddy,1986,2025
+35017,New Mexico,Grant,1986,2014
+35023,New Mexico,Hidalgo,1989,2001
+35025,New Mexico,Lea,1989,2025
+35027,New Mexico,Lincoln,2003,2025
+35028,New Mexico,Los Alamos,1988,2025
+35029,New Mexico,Luna,1986,2025
+35031,New Mexico,McKinley,1989,2013
+35035,New Mexico,Otero,1995,2007
+35039,New Mexico,Rio Arriba,2000,2025
+35043,New Mexico,Sandoval,1981,2025
+35045,New Mexico,San Juan,1980,2025
+35049,New Mexico,Santa Fe,1980,2025
+35053,New Mexico,Socorro,2000,2025
+35055,New Mexico,Taos,1989,2025
+35061,New Mexico,Valencia,1988,2025
+36001,New York,Albany,1985,2025
+36005,New York,Bronx,1980,2025
+36007,New York,Broome,1980,2003
+36013,New York,Chautauqua,1990,2025
+36015,New York,Chemung,1980,2012
+36021,New York,Columbia,1998,2003
+36027,New York,Dutchess,1980,2025
+36029,New York,Erie,1980,2025
+36031,New York,Essex,1980,2025
+36033,New York,Franklin,1986,2019
+36039,New York,Greene,1986,1998
+36041,New York,Hamilton,1991,2025
+36043,New York,Herkimer,1990,2019
+36045,New York,Jefferson,1986,2025
+36047,New York,Kings,1980,2025
+36053,New York,Madison,1990,2012
+36055,New York,Monroe,1980,2025
+36059,New York,Nassau,1980,2025
+36061,New York,New York,1980,2025
+36063,New York,Niagara,1980,2025
+36065,New York,Oneida,1980,2025
+36067,New York,Onondaga,1980,2025
+36071,New York,Orange,1989,2025
+36075,New York,Oswego,2003,2025
+36079,New York,Putnam,1990,2025
+36081,New York,Queens,1980,2025
+36083,New York,Rensselaer,1980,2012
+36085,New York,Richmond,1980,2025
+36087,New York,Rockland,1995,2025
+36089,New York,St. Lawrence,1999,2009
+36091,New York,Saratoga,1985,2025
+36093,New York,Schenectady,1980,2011
+36101,New York,Steuben,1990,2025
+36103,New York,Suffolk,1980,2025
+36109,New York,Tompkins,1990,2025
+36111,New York,Ulster,1989,2012
+36113,New York,Warren,1980,1996
+36117,New York,Wayne,1980,2025
+36119,New York,Westchester,1980,2025
+37001,North Carolina,Alamance,1993,2015
+37003,North Carolina,Alexander,1982,2025
+37011,North Carolina,Avery,1990,2025
+37013,North Carolina,Beaufort,1993,1997
+37019,North Carolina,Brunswick,1988,1990
+37021,North Carolina,Buncombe,1980,2025
+37023,North Carolina,Burke,1991,1994
+37025,North Carolina,Cabarrus,1992,2004
+37027,North Carolina,Caldwell,1981,2025
+37029,North Carolina,Camden,1988,2004
+37031,North Carolina,Carteret,1994,2025
+37033,North Carolina,Caswell,1993,2025
+37035,North Carolina,Catawba,1992,2025
+37037,North Carolina,Chatham,1987,2015
+37051,North Carolina,Cumberland,1981,2025
+37057,North Carolina,Davidson,1992,2025
+37059,North Carolina,Davie,1982,2014
+37061,North Carolina,Duplin,1992,2015
+37063,North Carolina,Durham,1980,2025
+37065,North Carolina,Edgecombe,1983,2025
+37067,North Carolina,Forsyth,1980,2025
+37069,North Carolina,Franklin,1993,2015
+37071,North Carolina,Gaston,1992,2015
+37075,North Carolina,Graham,2003,2025
+37077,North Carolina,Granville,1980,2025
+37081,North Carolina,Guilford,1980,2025
+37083,North Carolina,Halifax,1992,1997
+37085,North Carolina,Harnett,1990,2000
+37087,North Carolina,Haywood,1982,2025
+37089,North Carolina,Henderson,1994,2009
+37095,North Carolina,Hyde,2000,2025
+37099,North Carolina,Jackson,1999,2021
+37101,North Carolina,Johnston,1983,2025
+37103,North Carolina,Jones,1980,1983
+37105,North Carolina,Lee,2013,2018
+37107,North Carolina,Lenoir,1998,2025
+37109,North Carolina,Lincoln,1982,2025
+37111,North Carolina,McDowell,1990,2015
+37113,North Carolina,Macon,1990,2025
+37117,North Carolina,Martin,1983,2025
+37119,North Carolina,Mecklenburg,1980,2025
+37121,North Carolina,Mitchell,1990,2025
+37123,North Carolina,Montgomery,1982,2025
+37127,North Carolina,Nash,2003,2003
+37129,North Carolina,New Hanover,1980,2025
+37131,North Carolina,Northampton,1995,2025
+37133,North Carolina,Onslow,1990,2007
+37135,North Carolina,Orange,1994,2008
+37139,North Carolina,Pasquotank,1990,2003
+37145,North Carolina,Person,1982,2025
+37147,North Carolina,Pitt,1982,2025
+37151,North Carolina,Randolph,2001,2004
+37155,North Carolina,Robeson,1982,2014
+37157,North Carolina,Rockingham,1982,2025
+37159,North Carolina,Rowan,1992,2025
+37173,North Carolina,Swain,1995,2025
+37179,North Carolina,Union,1999,2025
+37183,North Carolina,Wake,1980,2025
+37189,North Carolina,Watauga,1994,2015
+37191,North Carolina,Wayne,1990,2015
+37195,North Carolina,Wilson,1992,1997
+37199,North Carolina,Yancey,1992,2024
+38007,North Dakota,Billings,1986,2025
+38013,North Dakota,Burke,1987,2025
+38015,North Dakota,Burleigh,1985,2025
+38017,North Dakota,Cass,1985,2025
+38025,North Dakota,Dunn,1980,2025
+38035,North Dakota,Grand Forks,1985,2001
+38053,North Dakota,McKenzie,1982,2025
+38055,North Dakota,McLean,1990,2008
+38057,North Dakota,Mercer,1980,2025
+38065,North Dakota,Oliver,1980,2025
+38089,North Dakota,Stark,1985,2001
+38091,North Dakota,Steele,1994,2001
+38093,North Dakota,Stutsman,1985,2017
+38101,North Dakota,Ward,1986,2025
+38105,North Dakota,Williams,1985,2019
+39001,Ohio,Adams,1987,2020
+39003,Ohio,Allen,1980,2025
+39007,Ohio,Ashtabula,1980,2025
+39009,Ohio,Athens,1991,2025
+39013,Ohio,Belmont,1988,2025
+39017,Ohio,Butler,1980,2025
+39023,Ohio,Clark,1980,2025
+39025,Ohio,Clermont,1980,2025
+39027,Ohio,Clinton,1980,2025
+39029,Ohio,Columbiana,1985,2025
+39033,Ohio,Crawford,1990,2010
+39035,Ohio,Cuyahoga,1980,2025
+39041,Ohio,Delaware,1997,2025
+39043,Ohio,Erie,1998,1999
+39047,Ohio,Fayette,1990,2022
+39049,Ohio,Franklin,1980,2025
+39053,Ohio,Gallia,2003,2004
+39055,Ohio,Geauga,1997,2025
+39057,Ohio,Greene,1989,2025
+39061,Ohio,Hamilton,1980,2025
+39063,Ohio,Hancock,1991,2011
+39067,Ohio,Harrison,2018,2022
+39073,Ohio,Hocking,1980,1982
+39077,Ohio,Huron,1990,1990
+39079,Ohio,Jackson,1991,1994
+39081,Ohio,Jefferson,1980,2025
+39083,Ohio,Knox,1988,2025
+39085,Ohio,Lake,1980,2025
+39087,Ohio,Lawrence,1988,2025
+39089,Ohio,Licking,1991,2025
+39091,Ohio,Logan,1990,1999
+39093,Ohio,Lorain,1980,2025
+39095,Ohio,Lucas,1980,2025
+39097,Ohio,Madison,1991,2025
+39099,Ohio,Mahoning,1980,2025
+39103,Ohio,Medina,1980,2025
+39107,Ohio,Mercer,1981,1981
+39109,Ohio,Miami,1993,2025
+39111,Ohio,Monroe,1993,2004
+39113,Ohio,Montgomery,1980,2025
+39121,Ohio,Noble,1985,2025
+39123,Ohio,Ottawa,1990,2001
+39129,Ohio,Pickaway,1987,1994
+39133,Ohio,Portage,1980,2025
+39135,Ohio,Preble,1980,2025
+39139,Ohio,Richland,1990,2000
+39143,Ohio,Sandusky,1986,2001
+39145,Ohio,Scioto,1988,2025
+39147,Ohio,Seneca,1991,2004
+39151,Ohio,Stark,1980,2025
+39153,Ohio,Summit,1980,2025
+39155,Ohio,Trumbull,1981,2025
+39157,Ohio,Tuscarawas,1992,1994
+39159,Ohio,Union,1990,1999
+39165,Ohio,Warren,1980,2025
+39167,Ohio,Washington,1990,2025
+39173,Ohio,Wood,1997,2025
+39175,Ohio,Wyandot,1989,2007
+40001,Oklahoma,Adair,2003,2025
+40013,Oklahoma,Bryan,2013,2018
+40015,Oklahoma,Caddo,2000,2017
+40017,Oklahoma,Canadian,1999,2025
+40019,Oklahoma,Carter,1989,2025
+40021,Oklahoma,Cherokee,1999,2017
+40023,Oklahoma,Choctaw,2017,2019
+40027,Oklahoma,Cleveland,1980,2025
+40031,Oklahoma,Comanche,1988,2025
+40033,Oklahoma,Cotton,2003,2016
+40037,Oklahoma,Creek,2003,2025
+40039,Oklahoma,Custer,1997,2019
+40043,Oklahoma,Dewey,2003,2025
+40045,Oklahoma,Ellis,2003,2015
+40047,Oklahoma,Garfield,1996,2005
+40051,Oklahoma,Grady,2016,2017
+40053,Oklahoma,Grant,2019,2025
+40067,Oklahoma,Jefferson,1999,2024
+40069,Oklahoma,Johnston,2003,2024
+40071,Oklahoma,Kay,1988,2025
+40075,Oklahoma,Kiowa,2021,2025
+40077,Oklahoma,Latimer,1997,2001
+40079,Oklahoma,Le Flore,2018,2019
+40081,Oklahoma,Lincoln,2000,2017
+40085,Oklahoma,Love,1999,2025
+40087,Oklahoma,McClain,1981,2025
+40089,Oklahoma,McCurtain,2010,2012
+40095,Oklahoma,Marshall,1999,2001
+40097,Oklahoma,Mayes,1989,2025
+40101,Oklahoma,Muskogee,1986,2019
+40105,Oklahoma,Nowata,2018,2023
+40109,Oklahoma,Oklahoma,1980,2025
+40111,Oklahoma,Okmulgee,1997,1998
+40113,Oklahoma,Osage,2010,2025
+40115,Oklahoma,Ottawa,1999,2025
+40117,Oklahoma,Pawnee,2000,2003
+40119,Oklahoma,Payne,1999,2003
+40121,Oklahoma,Pittsburg,1998,2025
+40123,Oklahoma,Pontotoc,2022,2024
+40125,Oklahoma,Pottawatomie,1999,2013
+40133,Oklahoma,Seminole,2000,2004
+40135,Oklahoma,Sequoyah,2004,2025
+40143,Oklahoma,Tulsa,1980,2025
+40147,Oklahoma,Washington,2016,2025
+40153,Oklahoma,Woodward,1989,1997
+41001,Oregon,Baker,2005,2025
+41003,Oregon,Benton,1999,2022
+41005,Oregon,Clackamas,1980,2025
+41009,Oregon,Columbia,1980,2025
+41011,Oregon,Coos,2011,2019
+41013,Oregon,Crook,1980,2025
+41017,Oregon,Deschutes,1983,2025
+41019,Oregon,Douglas,1990,2022
+41023,Oregon,Grant,2005,2025
+41025,Oregon,Harney,2000,2025
+41029,Oregon,Jackson,1980,2025
+41031,Oregon,Jefferson,2008,2025
+41033,Oregon,Josephine,1981,2025
+41035,Oregon,Klamath,1986,2025
+41037,Oregon,Lake,1991,2025
+41039,Oregon,Lane,1980,2025
+41041,Oregon,Lincoln,1985,1985
+41043,Oregon,Linn,1985,2025
+41047,Oregon,Marion,1980,2025
+41051,Oregon,Multnomah,1980,2025
+41059,Oregon,Umatilla,1983,2025
+41061,Oregon,Union,1984,2025
+41063,Oregon,Wallowa,2000,2025
+41065,Oregon,Wasco,1986,2025
+41067,Oregon,Washington,1999,2025
+41071,Oregon,Yamhill,2008,2011
+42001,Pennsylvania,Adams,1990,2025
+42003,Pennsylvania,Allegheny,1980,2025
+42005,Pennsylvania,Armstrong,1997,2025
+42007,Pennsylvania,Beaver,1980,2025
+42011,Pennsylvania,Berks,1980,2025
+42013,Pennsylvania,Blair,1980,2025
+42015,Pennsylvania,Bradford,2013,2025
+42017,Pennsylvania,Bucks,1980,2025
+42019,Pennsylvania,Butler,1980,1982
+42021,Pennsylvania,Cambria,1980,2025
+42027,Pennsylvania,Centre,1990,2025
+42029,Pennsylvania,Chester,1990,2025
+42033,Pennsylvania,Clearfield,1996,2022
+42041,Pennsylvania,Cumberland,2000,2025
+42043,Pennsylvania,Dauphin,1980,2025
+42045,Pennsylvania,Delaware,1980,2025
+42047,Pennsylvania,Elk,1990,2025
+42049,Pennsylvania,Erie,1980,2025
+42051,Pennsylvania,Fayette,2018,2025
+42055,Pennsylvania,Franklin,1996,2025
+42059,Pennsylvania,Greene,1997,2025
+42063,Pennsylvania,Indiana,2004,2025
+42069,Pennsylvania,Lackawanna,1980,2025
+42071,Pennsylvania,Lancaster,1980,2025
+42073,Pennsylvania,Lawrence,1980,2024
+42075,Pennsylvania,Lebanon,2011,2025
+42077,Pennsylvania,Lehigh,1980,2025
+42079,Pennsylvania,Luzerne,1980,2022
+42081,Pennsylvania,Lycoming,1980,2025
+42085,Pennsylvania,Mercer,1981,2025
+42089,Pennsylvania,Monroe,1997,2025
+42091,Pennsylvania,Montgomery,1980,2025
+42095,Pennsylvania,Northampton,1980,2025
+42099,Pennsylvania,Perry,1980,2014
+42101,Pennsylvania,Philadelphia,1980,2025
+42107,Pennsylvania,Schuylkill,1990,2007
+42111,Pennsylvania,Somerset,1990,2025
+42115,Pennsylvania,Susquehanna,2018,2025
+42117,Pennsylvania,Tioga,1999,2025
+42123,Pennsylvania,Warren,2025,2025
+42125,Pennsylvania,Washington,1980,2025
+42129,Pennsylvania,Westmoreland,1980,2025
+42131,Pennsylvania,Wyoming,2019,2025
+42133,Pennsylvania,York,1980,2025
+44003,Rhode Island,Kent,1980,2025
+44007,Rhode Island,Providence,1980,2025
+44009,Rhode Island,Washington,1997,2025
+45001,South Carolina,Abbeville,1991,2017
+45003,South Carolina,Aiken,1985,2025
+45007,South Carolina,Anderson,1991,2025
+45011,South Carolina,Barnwell,1985,2007
+45013,South Carolina,Beaufort,1980,2007
+45015,South Carolina,Berkeley,1980,2025
+45019,South Carolina,Charleston,1981,2025
+45021,South Carolina,Cherokee,1988,2016
+45023,South Carolina,Chester,1980,2007
+45025,South Carolina,Chesterfield,2000,2025
+45029,South Carolina,Colleton,1980,2019
+45031,South Carolina,Darlington,1980,2025
+45037,South Carolina,Edgefield,1980,2025
+45039,South Carolina,Fairfield,1991,2001
+45041,South Carolina,Florence,1999,2025
+45043,South Carolina,Georgetown,1982,2019
+45045,South Carolina,Greenville,1980,2025
+45047,South Carolina,Greenwood,1999,2007
+45051,South Carolina,Horry,1980,2025
+45063,South Carolina,Lexington,1980,2023
+45073,South Carolina,Oconee,1989,2019
+45075,South Carolina,Orangeburg,2003,2004
+45077,South Carolina,Pickens,1980,2019
+45079,South Carolina,Richland,1980,2025
+45083,South Carolina,Spartanburg,1990,2025
+45087,South Carolina,Union,1983,2007
+45089,South Carolina,Williamsburg,1991,2007
+45091,South Carolina,York,1980,2025
+46011,South Dakota,Brookings,1989,2025
+46013,South Dakota,Brown,1985,2025
+46021,South Dakota,Campbell,1985,1985
+46027,South Dakota,Clay,2022,2025
+46029,South Dakota,Codington,2003,2025
+46033,South Dakota,Custer,2000,2025
+46065,South Dakota,Hughes,1985,2025
+46071,South Dakota,Jackson,1987,2025
+46093,South Dakota,Meade,2001,2025
+46099,South Dakota,Minnehaha,1986,2025
+46103,South Dakota,Pennington,1985,2025
+46105,South Dakota,Perkins,1985,1986
+46109,South Dakota,Roberts,2001,2001
+46127,South Dakota,Union,2009,2021
+47001,Tennessee,Anderson,1992,2025
+47005,Tennessee,Benton,1995,1996
+47009,Tennessee,Blount,1984,2025
+47011,Tennessee,Bradley,1983,2012
+47025,Tennessee,Claiborne,1990,2025
+47031,Tennessee,Coffee,1995,2005
+47037,Tennessee,Davidson,1980,2025
+47041,Tennessee,DeKalb,1988,2025
+47043,Tennessee,Dickson,1993,2000
+47045,Tennessee,Dyer,1995,2025
+47047,Tennessee,Fayette,1987,1991
+47055,Tennessee,Giles,1980,1997
+47059,Tennessee,Greene,1999,2001
+47063,Tennessee,Hamblen,1993,2006
+47065,Tennessee,Hamilton,1980,2025
+47075,Tennessee,Haywood,1993,2008
+47079,Tennessee,Henry,1995,1998
+47085,Tennessee,Humphreys,1996,2003
+47089,Tennessee,Jefferson,1992,2025
+47093,Tennessee,Knox,1980,2025
+47099,Tennessee,Lawrence,1997,2025
+47105,Tennessee,Loudon,1990,2025
+47107,Tennessee,McMinn,1985,2025
+47113,Tennessee,Madison,1986,2025
+47117,Tennessee,Marshall,1993,1993
+47119,Tennessee,Maury,1980,2025
+47121,Tennessee,Meigs,2000,2013
+47125,Tennessee,Montgomery,1982,2025
+47127,Tennessee,Moore,1991,1992
+47131,Tennessee,Obion,2001,2004
+47141,Tennessee,Putnam,1995,2025
+47145,Tennessee,Roane,1981,2025
+47149,Tennessee,Rutherford,1988,2012
+47155,Tennessee,Sevier,1988,2025
+47157,Tennessee,Shelby,1980,2025
+47163,Tennessee,Sullivan,1980,2025
+47165,Tennessee,Sumner,1980,2025
+47167,Tennessee,Tipton,1990,1991
+47173,Tennessee,Union,1988,2016
+47179,Tennessee,Washington,1994,1998
+47187,Tennessee,Williamson,1988,2025
+47189,Tennessee,Wilson,1988,2025
+48013,Texas,Atascosa,2020,2025
+48027,Texas,Bell,1990,2025
+48029,Texas,Bexar,1980,2025
+48037,Texas,Bowie,1999,2025
+48039,Texas,Brazoria,1980,2025
+48041,Texas,Brazos,2020,2025
+48043,Texas,Brewster,1988,2025
+48055,Texas,Caldwell,1999,2003
+48061,Texas,Cameron,1980,2025
+48065,Texas,Carson,1992,1995
+48071,Texas,Chambers,1981,1987
+48085,Texas,Collin,1986,2025
+48091,Texas,Comal,1991,1992
+48109,Texas,Culberson,1987,2025
+48113,Texas,Dallas,1980,2025
+48121,Texas,Denton,1981,2025
+48135,Texas,Ector,1980,2025
+48139,Texas,Ellis,1991,2025
+48141,Texas,El Paso,1980,2025
+48149,Texas,Fayette,2005,2018
+48157,Texas,Fort Bend,1990,1990
+48167,Texas,Galveston,1980,2025
+48171,Texas,Gillespie,2011,2011
+48183,Texas,Gregg,1980,2025
+48199,Texas,Hardin,1989,1993
+48201,Texas,Harris,1980,2025
+48203,Texas,Harrison,2001,2025
+48209,Texas,Hays,2003,2011
+48215,Texas,Hidalgo,1996,2025
+48221,Texas,Hood,2000,2025
+48231,Texas,Hunt,2003,2025
+48233,Texas,Hutchinson,1980,1980
+48243,Texas,Jeff Davis,2003,2010
+48245,Texas,Jefferson,1980,2025
+48251,Texas,Johnson,1990,2025
+48255,Texas,Karnes,2020,2025
+48257,Texas,Kaufman,1991,2025
+48273,Texas,Kleberg,2003,2025
+48291,Texas,Liberty,1988,1988
+48303,Texas,Lubbock,1985,2025
+48309,Texas,McLennan,2000,2025
+48315,Texas,Marion,1998,2001
+48323,Texas,Maverick,2005,2025
+48339,Texas,Montgomery,1988,2025
+48349,Texas,Navarro,2009,2025
+48355,Texas,Nueces,1980,2025
+48361,Texas,Orange,1980,2025
+48367,Texas,Parker,1988,2025
+48373,Texas,Polk,2004,2025
+48375,Texas,Potter,1980,2025
+48381,Texas,Randall,2007,2025
+48397,Texas,Rockwall,1988,2025
+48409,Texas,San Patricio,1981,1984
+48423,Texas,Smith,1990,2025
+48439,Texas,Tarrant,1980,2025
+48453,Texas,Travis,1980,2025
+48457,Texas,Tyler,1987,1992
+48469,Texas,Victoria,1989,2025
+48473,Texas,Waller,1990,1990
+48479,Texas,Webb,1988,2025
+48485,Texas,Wichita,1989,2014
+48493,Texas,Wilson,2020,2025
+48497,Texas,Wise,1987,1987
+49003,Utah,Box Elder,1985,2025
+49005,Utah,Cache,1982,2025
+49007,Utah,Carbon,2011,2025
+49009,Utah,Daggett,2010,2014
+49011,Utah,Davis,1980,2025
+49013,Utah,Duchesne,1987,2025
+49015,Utah,Emery,1980,1981
+49017,Utah,Garfield,1988,2025
+49019,Utah,Grand,1984,2025
+49021,Utah,Iron,1988,2025
+49035,Utah,Salt Lake,1980,2025
+49037,Utah,San Juan,1988,2025
+49045,Utah,Tooele,1993,2025
+49047,Utah,Uintah,1980,2025
+49049,Utah,Utah,1980,2025
+49051,Utah,Wasatch,2024,2025
+49053,Utah,Washington,1995,2025
+49055,Utah,Wayne,2000,2025
+49057,Utah,Weber,1980,2025
+50001,Vermont,Addison,1980,2006
+50003,Vermont,Bennington,1986,2025
+50007,Vermont,Chittenden,1980,2025
+50021,Vermont,Rutland,1984,2025
+50023,Vermont,Washington,1983,2001
+50025,Vermont,Windham,1982,2025
+50027,Vermont,Windsor,1981,1981
+51003,Virginia,Albemarle,2008,2025
+51009,Virginia,Amherst,1990,1993
+51013,Virginia,Arlington,1980,2025
+51015,Virginia,Augusta,1985,1994
+51027,Virginia,Buchanan,1988,1992
+51031,Virginia,Campbell,1989,1994
+51033,Virginia,Caroline,1993,2025
+51035,Virginia,Carroll,1989,2025
+51036,Virginia,Charles,1988,2025
+51041,Virginia,Chesterfield,1980,2025
+51047,Virginia,Culpeper,1992,2012
+51059,Virginia,Fairfax,1980,2025
+51061,Virginia,Fauquier,1981,2025
+51069,Virginia,Frederick,1992,2025
+51071,Virginia,Giles,1990,2025
+51085,Virginia,Hanover,1980,2025
+51087,Virginia,Henrico,1980,2025
+51089,Virginia,Henry,1994,1997
+51093,Virginia,Isle of Wight,1993,1995
+51101,Virginia,King William,1990,2016
+51107,Virginia,Loudoun,1990,2025
+51113,Virginia,Madison,1983,2025
+51131,Virginia,Northampton,1980,1990
+51133,Virginia,Northumberland,1992,2003
+51139,Virginia,Page,1999,2015
+51143,Virginia,Pittsylvania,2021,2022
+51147,Virginia,Prince Edward,1990,2025
+51153,Virginia,Prince William,1980,2025
+51161,Virginia,Roanoke,1981,2025
+51163,Virginia,Rockbridge,1994,2025
+51165,Virginia,Rockingham,1997,2025
+51173,Virginia,Smyth,1980,1997
+51179,Virginia,Stafford,1992,2025
+51185,Virginia,Tazewell,1995,1999
+51187,Virginia,Warren,1983,2012
+51191,Virginia,Washington,1985,1985
+51195,Virginia,Wise,1994,2000
+51197,Virginia,Wythe,1990,2025
+51199,Virginia,York,1989,1995
+51510,Virginia,Alexandria City,1980,2021
+51520,Virginia,Bristol City,1989,2025
+51540,Virginia,Charlottesville City,1988,2007
+51550,Virginia,Chesapeake City,1980,2004
+51580,Virginia,Covington City,1989,1998
+51600,Virginia,Fairfax City,1980,1993
+51610,Virginia,Falls Church City,1987,1989
+51630,Virginia,Fredericksburg City,1980,2017
+51650,Virginia,Hampton City,1980,2025
+51670,Virginia,Hopewell City,1988,2025
+51680,Virginia,Lynchburg City,1988,2025
+51690,Virginia,Martinsville City,1989,1998
+51700,Virginia,Newport News City,1980,2010
+51710,Virginia,Norfolk City,1980,2025
+51740,Virginia,Portsmouth City,1989,1991
+51760,Virginia,Richmond City,1980,2025
+51770,Virginia,Roanoke City,1985,2013
+51775,Virginia,Salem City,1980,2025
+51800,Virginia,Suffolk City,1987,2025
+51810,Virginia,Virginia Beach City,1980,2025
+51840,Virginia,Winchester City,1989,2020
+53001,Washington,Adams,1993,2025
+53003,Washington,Asotin,1985,2025
+53005,Washington,Benton,1985,2025
+53007,Washington,Chelan,1986,2025
+53009,Washington,Clallam,1987,2025
+53011,Washington,Clark,1980,2025
+53013,Washington,Columbia,2003,2025
+53015,Washington,Cowlitz,1986,2025
+53021,Washington,Franklin,2003,2025
+53023,Washington,Garfield,2017,2025
+53025,Washington,Grant,2003,2025
+53027,Washington,Grays Harbor,1990,2025
+53031,Washington,Jefferson,1992,2025
+53033,Washington,King,1980,2025
+53035,Washington,Kitsap,1986,2025
+53037,Washington,Kittitas,1993,2025
+53039,Washington,Klickitat,1993,2025
+53041,Washington,Lewis,1995,2025
+53045,Washington,Mason,1991,2025
+53047,Washington,Okanogan,1987,2025
+53049,Washington,Pacific,2023,2025
+53051,Washington,Pend Oreille,2006,2022
+53053,Washington,Pierce,1980,2025
+53055,Washington,San Juan,2019,2019
+53057,Washington,Skagit,1996,2025
+53059,Washington,Skamania,2003,2007
+53061,Washington,Snohomish,1980,2025
+53063,Washington,Spokane,1980,2025
+53065,Washington,Stevens,1992,2025
+53067,Washington,Thurston,1985,2025
+53071,Washington,Walla Walla,1986,2025
+53073,Washington,Whatcom,1986,2025
+53075,Washington,Whitman,2000,2025
+53077,Washington,Yakima,1980,2025
+54003,West Virginia,Berkeley,1999,2025
+54009,West Virginia,Brooke,1985,2025
+54011,West Virginia,Cabell,1982,2025
+54019,West Virginia,Fayette,1993,1999
+54021,West Virginia,Gilmer,1990,2022
+54025,West Virginia,Greenbrier,1980,2025
+54029,West Virginia,Hancock,1982,2025
+54033,West Virginia,Harrison,1999,2025
+54039,West Virginia,Kanawha,1980,2025
+54049,West Virginia,Marion,2000,2025
+54051,West Virginia,Marshall,1996,2025
+54055,West Virginia,Mercer,2000,2005
+54061,West Virginia,Monongalia,1995,2025
+54069,West Virginia,Ohio,1980,2025
+54079,West Virginia,Putnam,1993,1999
+54081,West Virginia,Raleigh,1999,2015
+54089,West Virginia,Summers,1999,2005
+54093,West Virginia,Tucker,1990,2025
+54099,West Virginia,Wayne,1991,2005
+54107,West Virginia,Wood,1983,2025
+55003,Wisconsin,Ashland,2001,2025
+55005,Wisconsin,Barron,2011,2013
+55009,Wisconsin,Brown,1980,2025
+55011,Wisconsin,Buffalo,1981,1984
+55017,Wisconsin,Chippewa,1980,2013
+55021,Wisconsin,Columbia,1980,2025
+55025,Wisconsin,Dane,1980,2025
+55027,Wisconsin,Dodge,1982,2025
+55029,Wisconsin,Door,1989,2025
+55031,Wisconsin,Douglas,1980,2005
+55033,Wisconsin,Dunn,1980,1980
+55035,Wisconsin,Eau Claire,1980,2025
+55037,Wisconsin,Florence,1987,2010
+55039,Wisconsin,Fond du Lac,1984,2025
+55041,Wisconsin,Forest,1994,2025
+55043,Wisconsin,Grant,1980,2025
+55045,Wisconsin,Green,2000,2004
+55053,Wisconsin,Jackson,2012,2025
+55055,Wisconsin,Jefferson,1985,2025
+55059,Wisconsin,Kenosha,1980,2025
+55061,Wisconsin,Kewaunee,1985,2025
+55063,Wisconsin,La Crosse,1980,2025
+55071,Wisconsin,Manitowoc,1984,2025
+55073,Wisconsin,Marathon,1980,2025
+55079,Wisconsin,Milwaukee,1980,2025
+55081,Wisconsin,Monroe,2012,2025
+55083,Wisconsin,Oconto,1980,1981
+55085,Wisconsin,Oneida,1989,2011
+55087,Wisconsin,Outagamie,1980,2025
+55089,Wisconsin,Ozaukee,1980,2025
+55095,Wisconsin,Polk,1991,1999
+55099,Wisconsin,Price,1980,1980
+55101,Wisconsin,Racine,1980,2025
+55105,Wisconsin,Rock,1980,2025
+55107,Wisconsin,Rusk,1988,1988
+55109,Wisconsin,St. Croix,1980,2010
+55111,Wisconsin,Sauk,1985,2025
+55117,Wisconsin,Sheboygan,1980,2025
+55119,Wisconsin,Taylor,1980,2025
+55121,Wisconsin,Trempealeau,2013,2013
+55123,Wisconsin,Vernon,1983,2010
+55125,Wisconsin,Vilas,1981,2025
+55127,Wisconsin,Walworth,1980,2025
+55131,Wisconsin,Washington,1980,2010
+55133,Wisconsin,Waukesha,1980,2025
+55135,Wisconsin,Waupaca,2004,2006
+55139,Wisconsin,Winnebago,1980,2003
+55141,Wisconsin,Wood,1980,2003
+56001,Wyoming,Albany,1985,2025
+56003,Wyoming,Big Horn,2010,2024
+56005,Wyoming,Campbell,1985,2025
+56007,Wyoming,Carbon,1994,2025
+56009,Wyoming,Converse,1995,2025
+56011,Wyoming,Crook,2008,2012
+56013,Wyoming,Fremont,1985,2025
+56015,Wyoming,Goshen,2014,2016
+56019,Wyoming,Johnson,2003,2025
+56021,Wyoming,Laramie,1984,2025
+56023,Wyoming,Lincoln,1994,2025
+56025,Wyoming,Natrona,1985,2025
+56029,Wyoming,Park,1988,2025
+56031,Wyoming,Platte,1995,2025
+56033,Wyoming,Sheridan,1985,2025
+56035,Wyoming,Sublette,1988,2025
+56037,Wyoming,Sweetwater,1985,2025
+56039,Wyoming,Teton,1985,2025
+56041,Wyoming,Uinta,1985,2025
+56043,Wyoming,Washakie,2024,2025
+56045,Wyoming,Weston,2012,2024
+66010,Guam,Guam,1989,1991
+72001,Puerto Rico,Adjuntas,2005,2021
+72017,Puerto Rico,Barceloneta,1990,2005
+72021,Puerto Rico,Bayamon,1987,2025
+72025,Puerto Rico,Caguas,2016,2025
+72031,Puerto Rico,Carolina,1990,2005
+72033,Puerto Rico,Catano,1994,2025
+72053,Puerto Rico,Fajardo,1989,2025
+72054,Puerto Rico,Florida,1986,1989
+72057,Puerto Rico,Guayama,1987,2025
+72059,Puerto Rico,Guayanilla,1999,2017
+72061,Puerto Rico,Guaynabo,1985,2025
+72069,Puerto Rico,Humacao,1997,2014
+72077,Puerto Rico,Juncos,2007,2020
+72081,Puerto Rico,Lares,1999,2004
+72091,Puerto Rico,Manati,1990,2005
+72097,Puerto Rico,Mayagnez,1999,2025
+72113,Puerto Rico,Ponce,1982,2025
+72119,Puerto Rico,Rio Grande,1995,2008
+72123,Puerto Rico,Salinas,2006,2007
+72127,Puerto Rico,San Juan,1981,2021
+72137,Puerto Rico,Toa Baja,1981,1993
+72147,Puerto Rico,Vieques,2000,2003
+78010,Virgin Islands,St Croix,1996,2022
+78020,Virgin Islands,St John,1990,2025
+78030,Virgin Islands,St Thomas,1995,2020
+80002,Country Of Mexico,BAJA CALIFORNIA NORTE,1994,2022
+80006,Country Of Mexico,CHIHUAHUA STATE,1990,2014
+80026,Country Of Mexico,SONORA,1993,2025
+CC004,Canada,New Brunswick,1995,2005
+CC008,Canada,Ontario,2004,2004
+CC011,Canada,Saskatchewan,2000,2006

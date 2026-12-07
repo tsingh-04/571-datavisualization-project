@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>County Air Quality: comparison views</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<h1>County air quality: comparison views</h1>
+<p class="sub">EPA AirData daily county AQI, <span id="range"></span>. Compare a county with its neighbors and its state, and scan the worst county-days on record.</p>
+<p id="status" role="status"></p>
+<div class="ctl">
+  <label>State <select id="state"></select></label>
+  <label>Year <select id="year"></select></label>
+  <label><input type="checkbox" id="fixed"> Same color scale for every year (0–30%)</label>
+</div>
+<div class="grid">
+<section aria-labelledby="h-map">
+  <h2 id="h-map">1. County map</h2>
+  <p class="note">Share of reported days with AQI above 100 in <span id="yr1"></span>. Select a county to compare it. <b id="cov"></b></p>
+  <svg id="map" viewBox="0 0 520 560" role="group" aria-label="Counties"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--nodata)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--nohatch);stroke-width:2"/></pattern></defs></svg>
+  <div class="legend"><span>0%</span><span class="bar" id="lg"></span><span id="lgmax"></span><span>% unhealthy days</span></div>
+  <div class="key"><span><span class="sw" style="border:3px solid var(--ink)"></span>Selected</span><span><span class="sw" style="border:2px dashed var(--ink)"></span>Neighbor</span><span><span class="sw" style="background:repeating-linear-gradient(45deg,var(--nodata) 0 3px,var(--nohatch) 3px 5px);border:1px solid var(--line)"></span>No monitor data</span><span><span class="sw" style="background:#fd8d3c;opacity:.55"></span>Faded: under 75% of days reported</span></div>
+  <hr>
+  <h2 style="font-size:15px">Compare unhealthy days</h2>
+  <svg id="bars" viewBox="0 0 480 130" role="img" aria-label="Bar comparison"></svg>
+  <p class="note" id="cmpnote" style="margin-top:6px"></p>
+</section>
+<section aria-labelledby="h-worst">
+  <h2 id="h-worst">2. Worst days list</h2>
+  <p class="note">Highest AQI county-days, <span id="wrange"></span>. Click a row to open that county on that date.</p>
+  <div class="flt">
+    <label>Pollutant <select id="pol"><option value="">All</option><option>Ozone</option><option>PM2.5</option><option>PM10</option><option>NO2</option><option>CO</option></select></label>
+    <label><input type="checkbox" id="smk"> Smoke-likely only</label>
+    <label>Years <input type="number" id="y0"> to <input type="number" id="y1"></label>
+    <label>Show <select id="topn"><option>25</option><option>50</option><option>100</option></select></label>
+  </div>
+  <div class="tw" tabindex="0" aria-label="Worst days table, scrollable"><table>
+    <thead><tr><th>County</th><th><button data-s="date" title="Sort by date">Date</button></th><th class="num"><button data-s="aqi" title="Sort by AQI">AQI ▾</button></th><th>Pollutant</th><th>Smoke-likely</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <p class="note" style="margin-top:8px">“Smoke-likely” is a proxy: a PM2.5 day above AQI 100, May to October, when at least 10 counties are at that level. It is not a confirmed wildfire. Filters apply before ranking. AQI above 500 is beyond the index scale (mostly PM10 dust) and is shown as EPA reported it.</p>
+</section>
+</div>
+<div class="strip" id="strip" aria-live="polite"></div>
+<p class="note" style="margin-top:10px">Source: U.S. EPA Air Quality System daily AQI by county. Boundaries: Census county polygons via us-atlas. Only counties with monitors have data. Neighbors are counties in the same state. State average is the mean of the state’s county percentages.</p>
+</main>
+<div class="tip" id="tip"></div>
+<script src="app.js"></script>
+</body>
+</html>

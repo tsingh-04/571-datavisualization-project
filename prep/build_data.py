@@ -86,6 +86,7 @@ def combine(years: range) -> pd.DataFrame:
     })
     df["fips"] = df["state_code"].str.zfill(2) + df["county_code"].str.zfill(3)
     df["date"] = pd.to_datetime(df["date"])
+    df["aqi_raw"] = df["aqi"]  # uncapped AirData value; worst days are ranked on this
     df["aqi"] = df["aqi"].clip(upper=500)
     df["year"] = df["date"].dt.year
     df["month"] = df["date"].dt.month
@@ -177,10 +178,23 @@ def write_county_month(df: pd.DataFrame) -> None:
     g.to_csv(OUT / "county_month.csv", index=False)
 
 
+def select_worst(df: pd.DataFrame) -> pd.DataFrame:
+    """Rows for the worst-days list: the WORST_N highest days overall, per defining
+    pollutant, and among smoke-likely days. Keeping each group separately means the
+    pollutant and smoke filters rank within the filter instead of filtering a list that
+    only holds one kind of day (PM10 dust events dwarf every other pollutant).
+    Ranked on the uncapped AQI: after the 0-500 cap hundreds of days tie at 500."""
+    cols = ["fips", "state", "county", "date", "aqi", "aqi_raw", "category", "param", "smoke_likely"]
+    parts = [df.nlargest(WORST_N, "aqi_raw")]
+    parts += [g.nlargest(WORST_N, "aqi_raw") for _, g in df.groupby("param")]
+    parts.append(df[df["smoke_likely"]].nlargest(WORST_N, "aqi_raw"))
+    w = pd.concat(parts).drop_duplicates(["fips", "date"])
+    return w.sort_values("aqi_raw", ascending=False)[cols]
+
+
 def write_worst_days(df: pd.DataFrame) -> None:
     """Worst-days list (view 2)."""
-    w = (df.nlargest(WORST_N, "aqi")
-           [["fips", "state", "county", "date", "aqi", "category", "param", "smoke_likely"]])
+    w = select_worst(df).copy()
     w["date"] = w["date"].dt.strftime("%Y-%m-%d")
     w.to_csv(OUT / "worst_days.csv", index=False)
 
