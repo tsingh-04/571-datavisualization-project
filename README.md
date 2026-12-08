@@ -1,105 +1,145 @@
-# U.S. County Air Quality Dashboard (CS 571 Semester Project)
+# U.S. County Air Quality Dashboard
 
-An interactive dashboard for exploring daily Air Quality Index (AQI) data for
-U.S. counties from 1980 to 2025. It is designed for three users: a county
-public-health official, a caregiver of an elderly person with lung disease,
-and an environmental journalist.
+An interactive dashboard for exploring historical air quality patterns across U.S. counties from 1980 to 2025. The dashboard combines five coordinated visualizations to help users compare geographic differences, identify seasonal patterns, examine long-term trends, and investigate extreme air quality events.
 
-## Data
+The project is designed for county public-health officials, caregivers of individuals with respiratory conditions, and environmental journalists.
 
-**Source:** U.S. EPA Air Quality System (AQS), AirData pre-generated files,
-`daily_aqi_by_county_{year}.zip` for 1980–2025
-(<https://aqs.epa.gov/aqsweb/airdata/download_files.html>). Free, public
-government data.
+**Live Dashboard:** [U.S. County Air Quality Dashboard](https://tsingh-04.github.io/571-datavisualization-project/)
 
-Each row is one county-day: the county's daily AQI (0–500), its category
-(Good to Hazardous), the pollutant that set it (ozone, PM2.5, PM10, NO2, CO)
-and the number of sites reporting. About 11.96 million county-days across
-1,542 counties.
+## Data Source
 
-**Limitations:** a county's AQI often comes from a single monitor (median 1
-site), so it may not represent the whole county. Monitor coverage changes
-over time, so the dashboard shows data completeness and fades years with
-under 75% of days reported. The smoke-likely flag is a proxy, not a confirmed
-wildfire classification.
+The project uses publicly available [U.S. EPA Air Quality System (AQS) AirData](https://aqs.epa.gov/aqsweb/airdata/download_files.html) daily county AQI files (`daily_aqi_by_county_{year}.zip`). The dataset contains **11,956,261 county-day records across 1,542 counties over 46 years (1980–2025)**.
 
-## Repo layout
+Each record contains a county identifier, date, daily AQI, AQI category, defining pollutant (Ozone, PM2.5, PM10, NO2, or CO), and number of monitoring sites reporting. County boundaries are provided by Census-derived us-atlas geographic data.
 
-```
-prep/build_data.py    downloads the EPA files, combines them, writes summaries
-data/raw/             zips + combined table (not committed; see .gitignore)
-data/processed/       small summary files the dashboard reads (committed)
-data/processed/calendar/  one daily CSV per county for the county profile
-                      (not committed; built with --calendar-only)
-app/                  dashboard code
-```
+## Dashboard Features
 
-## Rebuilding the data
+| Visualization | Purpose | Analytical tasks |
+|---|---|---|
+| County map and comparison bars | Compare unhealthy-day percentages across a selected county, its neighbors, and its state | T2 |
+| Worst-days table | Explore extreme AQI events by year, defining pollutant, and smoke-likely status | T7 |
+| Monthly stacked bars | Identify seasonal patterns and pollutant contributions | T1, T5 |
+| Yearly stacked area chart | Examine historical trends and compare them with a selected baseline | T3, T6 |
+| Monthly calendar heatmap | Explore daily AQI categories for a selected month across years | T4 |
+
+The dashboard includes shared county search, year-range and pollutant filters, baseline selection, a count/percentage toggle for county profile charts, an AQI legend, and a data-completeness indicator.
+
+## Running Locally
+
+### Requirements
+
+- Python 3 (developed with Python 3.11)
+- Git
+- A modern web browser and an internet connection (EPA downloads and JavaScript CDN dependencies)
+
+### 1. Clone the repository
 
 ```bash
-pip install -r requirements.txt
-python prep/build_data.py
+git clone https://github.com/tsingh-04/571-datavisualization-project.git
+cd 571-datavisualization-project
 ```
 
-This downloads 46 yearly zips into `data/raw/` (already-downloaded files are
-skipped), combines them into `data/raw/daily_aqi_combined.parquet`, and
-writes the summary files below. To rebuild from zips you already have:
-`python prep/build_data.py --skip-download`.
+### 2. Install dependencies
 
-To build only the county profile's `calendar/` folder (it is not committed,
-so everyone builds it once) without touching the committed CSVs:
+Create a virtual environment and install the Python packages:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+On Windows, activate the environment with `venv\Scripts\activate` (Command Prompt) or `venv\Scripts\Activate.ps1` (PowerShell).
+
+### 3. Download and prepare the data
+
+The raw EPA files, full combined dataset, and generated county calendar files are intentionally not committed to GitHub. Users running the project locally download and preprocess the data on their own devices using the provided script.
+
+The repository includes the processed summary CSVs. To generate the additional daily county files needed by the county profile without changing those summaries, run:
 
 ```bash
 python prep/build_data.py --calendar-only
 ```
 
-This takes about 40 seconds once the zips are downloaded.
+This automatically downloads the annual EPA ZIP files into `data/raw/`, combines the records, and generates one calendar CSV per county in `data/processed/calendar/`. Previously downloaded ZIP files are reused. The first run requires network access and sufficient local disk space.
 
-## Processed files
+To rebuild the entire dataset and all processed files instead, run:
 
-| File | One row per | Used by |
-|---|---|---|
-| `counties.csv` | county | search box, labels |
-| `county_year.csv` | county × year | map, comparison bar, yearly trend |
-| `state_year.csv` | state × year | state average in comparison bar |
-| `county_month.csv` | county × year × month | not used by the app (the profile computes months from the calendar files) |
-| `worst_days.csv` | county-day (top 500 by AQI) | worst-days list |
-| `calendar/{fips}.csv` | day with data (one file per county) | county profile: monthly bars, yearly trend, month calendar |
+```bash
+python prep/build_data.py
+```
 
-**Derived fields**
+The full rebuild also saves the combined dataset locally in Parquet format (compressed CSV fallback if PyArrow is unavailable).
 
-- `unhealthy_*`: days with AQI > 100, split by the defining pollutant
-  (`ozone`, `pm25`, `other`).
-- `pct_unhealthy`: unhealthy days ÷ days reported × 100.
-- `completeness`: days reported ÷ days in the year.
-- `state_avg_pct_unhealthy`: mean of the state's county percentages.
-- `smoke_likely`: a PM2.5 day with AQI > 100, May–October, on a date when at
-  least 10 counties are at that level.
+If the complete set of raw ZIP files has already been downloaded, the following commands allow individual components to be regenerated without downloading the files again:
 
-**Calendar files.** One CSV per county, `calendar/{fips}.csv`, with one row
-per day that has data: `date,aqi,pollutant` (for example
-`2005-08-01,57,Ozone`). `pollutant` is the one that set the day's AQI. The
-browser can't load all 12 million days at once, so the profile loads only the
-selected county's file. AQI category is computed from the AQI value using the
-EPA breakpoints (0–50, 51–100, 101–150, 151–200, 201–300, 301+).
+| Command | Output |
+|---|---|
+| `python prep/build_data.py --skip-download` | Full data rebuild |
+| `python prep/build_data.py --skip-download --calendar-only` | County calendar files |
+| `python prep/build_data.py --skip-download --county-year-only` | County-year and state-year summaries |
+| `python prep/build_data.py --skip-download --worst-days-only` | Ranked extreme-event summary |
 
-## Running the dashboard
+### 4. Launch the dashboard
 
-From the repo root:
+From the repository root, run:
 
 ```bash
 python3 -m http.server 8000
-# open http://localhost:8000/app/
 ```
 
-The county profile needs `data/processed/calendar/`, which is not committed: run `python prep/build_data.py --calendar-only` once first (see above). See `app/README.md` for the views and how they link.
+Open **[http://localhost:8000/app/](http://localhost:8000/app/)** in your browser.
 
-**Website.** `.github/workflows/pages.yml` builds the calendar files and
-deploys the dashboard to GitHub Pages on every push to `main`
-(<https://tsingh-04.github.io/571-datavisualization-project/>). Pull requests
-run the same build without deploying. A repo admin turns it on once:
-Settings → Pages → Source: GitHub Actions.
+Keep the server running while using the dashboard. Press `Ctrl+C` to stop it. The dashboard must be served through HTTP rather than opened directly as a local HTML file because it loads data using JavaScript.
 
-## Team
+## Project Structure
 
-_TODO: names and who built which views._
+```text
+571-datavisualization-project/
+├── .github/workflows/
+│   └── pages.yml          # GitHub Pages build and deployment
+├── app/
+│   ├── index.html         # Dashboard layout and shared controls container
+│   ├── app.js             # Comparison views and shared filter integration
+│   ├── profile.js         # County profile views and controls
+│   ├── styles.css         # Dashboard styling
+│   ├── profile.css        # County profile styling
+│   └── counties-10m.json  # Geographic boundaries
+├── data/
+│   ├── raw/               # Downloaded EPA data (generated locally)
+│   └── processed/         # Processed summary CSVs and generated calendars
+├── prep/
+│   └── build_data.py      # Data download and preprocessing pipeline
+├── requirements.txt      # Python dependencies
+└── README.md
+```
+
+### Processed Data
+
+| File | Purpose |
+|---|---|
+| `counties.csv` | County lookup, search, and labels |
+| `county_year.csv` | Annual county counts, pollutant-specific counts, and geographic comparisons |
+| `state_year.csv` | Annual state summary statistics |
+| `worst_days.csv` | Ranked extreme AQI event candidates |
+| `calendar/{fips}.csv` | Daily county records used by the three profile views (generated locally) |
+| `county_month.csv` | Optional generated monthly summary; the current profile computes monthly statistics from calendar files |
+
+The frontend uses custom JavaScript events (`aqi:select` and `aqi:filters`) to coordinate county/date selections and shared year/pollutant filters between `app.js` and `profile.js`. County calendar files are loaded on demand rather than loading the entire historical dataset into the browser.
+
+## Technologies
+
+- **Frontend:** HTML, CSS, JavaScript, D3.js, TopoJSON, SVG
+- **Data preprocessing:** Python, Pandas, PyArrow
+- **Hosting:** GitHub Pages and GitHub Actions
+
+## Limitations
+
+- Monitoring coverage varies by county and year, and individual monitors may not represent conditions throughout an entire county. Counties and years with less than 75% completeness are faded, and missing data are explicitly indicated.
+- Geographic neighbor comparisons are limited to counties sharing boundaries within the same state. State and neighbor averages include only counties with available monitoring data.
+- The smoke-likely flag is a heuristic for potential wildfire smoke events and does not establish the cause of an individual event.
+- Pollutant statistics refer to the pollutant defining the daily AQI rather than independent measurements of every pollutant.
+
+## Deployment
+
+The repository includes a GitHub Actions workflow (`.github/workflows/pages.yml`) for generating county calendar data and deploying the dashboard to GitHub Pages when changes are pushed to `main`. To enable deployment, a repository administrator selects **GitHub Actions** under **Settings → Pages → Build and deployment**.
