@@ -7,6 +7,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="profile.css">
 </head>
 <body>
 <main>
@@ -47,9 +48,11 @@
 </section>
 </div>
 <div class="strip" id="strip" aria-live="polite"></div>
+<section class="profile" id="profile" aria-labelledby="profile-title"></section>
 <p class="note" style="margin-top:10px">Source: U.S. EPA Air Quality System daily AQI by county. Boundaries: Census county polygons via us-atlas. Only counties with monitors have data. Neighbors are counties in the same state. State average is the mean of the state’s county percentages.</p>
 </main>
 <div class="tip" id="tip"></div>
 <script src="app.js"></script>
+<script src="profile.js"></script>
 </body>
 </html>

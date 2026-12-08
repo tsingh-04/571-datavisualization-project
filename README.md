@@ -29,6 +29,8 @@ wildfire classification.
 prep/build_data.py    downloads the EPA files, combines them, writes summaries
 data/raw/             zips + combined table (not committed; see .gitignore)
 data/processed/       small summary files the dashboard reads (committed)
+data/processed/calendar/  one daily CSV per county for the county profile
+                      (not committed; built with --calendar-only)
 app/                  dashboard code
 ```
 
@@ -44,6 +46,15 @@ skipped), combines them into `data/raw/daily_aqi_combined.parquet`, and
 writes the summary files below. To rebuild from zips you already have:
 `python prep/build_data.py --skip-download`.
 
+To build only the county profile's `calendar/` folder (it is not committed,
+so everyone builds it once) without touching the committed CSVs:
+
+```bash
+python prep/build_data.py --calendar-only
+```
+
+This takes about 40 seconds once the zips are downloaded.
+
 ## Processed files
 
 | File | One row per | Used by |
@@ -51,9 +62,9 @@ writes the summary files below. To rebuild from zips you already have:
 | `counties.csv` | county | search box, labels |
 | `county_year.csv` | county × year | map, comparison bar, yearly trend |
 | `state_year.csv` | state × year | state average in comparison bar |
-| `county_month.csv` | county × year × month | monthly stacked bars |
+| `county_month.csv` | county × year × month | not used by the app (the profile computes months from the calendar files) |
 | `worst_days.csv` | county-day (top 500 by AQI) | worst-days list |
-| `calendar/{fips}.json` | county (every day) | month calendar |
+| `calendar/{fips}.csv` | day with data (one file per county) | county profile: monthly bars, yearly trend, month calendar |
 
 **Derived fields**
 
@@ -65,16 +76,29 @@ writes the summary files below. To rebuild from zips you already have:
 - `smoke_likely`: a PM2.5 day with AQI > 100, May–October, on a date when at
   least 10 counties are at that level.
 
-**Calendar file format.** One compact JSON per county:
-`aqi` is a list with one entry per day from `start` to 2025-12-31 (`null` = no
-data); `param` is a string with one character per day (`O` ozone, `P` PM2.5,
-`M` PM10, `N` NO2, `C` CO, `X` other, `.` no data); `smoke` lists the day
-indexes flagged smoke-likely. AQI category is computed from the AQI value
-using the EPA breakpoints (0–50, 51–100, 101–150, 151–200, 201–300, 301+).
+**Calendar files.** One CSV per county, `calendar/{fips}.csv`, with one row
+per day that has data: `date,aqi,pollutant` (for example
+`2005-08-01,57,Ozone`). `pollutant` is the one that set the day's AQI. The
+browser can't load all 12 million days at once, so the profile loads only the
+selected county's file. AQI category is computed from the AQI value using the
+EPA breakpoints (0–50, 51–100, 101–150, 151–200, 201–300, 301+).
 
 ## Running the dashboard
 
-_TODO: add once the app stack is set._
+From the repo root:
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000/app/
+```
+
+The county profile needs `data/processed/calendar/`, which is not committed: run `python prep/build_data.py --calendar-only` once first (see above). See `app/README.md` for the views and how they link.
+
+**Website.** `.github/workflows/pages.yml` builds the calendar files and
+deploys the dashboard to GitHub Pages on every push to `main`
+(<https://tsingh-04.github.io/571-datavisualization-project/>). Pull requests
+run the same build without deploying. A repo admin turns it on once:
+Settings → Pages → Source: GitHub Actions.
 
 ## Team
 

@@ -5,18 +5,20 @@ Steps:
      (files already present are skipped).
   2. Combine them into one table: data/raw/daily_aqi_combined.parquet
      (falls back to .csv.gz if pyarrow is not installed).
-  3. Write small summary files for each dashboard view into data/processed/.
+  3. Write small summary files for each dashboard view into data/processed/,
+     plus data/processed/calendar/ (one daily CSV per county for the county
+     profile; not committed, so each person builds it once).
 
 Usage (from the repo root):
   python prep/build_data.py                 # download + build everything
   python prep/build_data.py --skip-download # build from zips already in data/raw/
+  python prep/build_data.py --calendar-only # only data/processed/calendar/; leaves the committed CSVs alone
   python prep/build_data.py --start 2005 --end 2025
 """
 
 from __future__ import annotations
 
 import argparse
-import json
 import sys
 import time
 import urllib.request
@@ -33,9 +35,6 @@ UNHEALTHY = 100          # a day is unhealthy when AQI > 100
 WORST_N = 500            # rows kept for the worst-days list
 SMOKE_MIN_COUNTIES = 10  # smoke-likely: >= this many counties at PM2.5 AQI > 100 that day
 SMOKE_MONTHS = range(5, 11)  # May-October
-
-# One-letter codes for the defining pollutant, used in the calendar files.
-PARAM_CODE = {"Ozone": "O", "PM2.5": "P", "PM10": "M", "NO2": "N", "CO": "C"}
 
 
 # --------------------------------------------------------------------------- #
@@ -200,28 +199,21 @@ def write_worst_days(df: pd.DataFrame) -> None:
 
 
 def write_calendars(df: pd.DataFrame) -> None:
-    """Month calendar (view 5): one compact JSON per county.
+    """County profile (views 3-5): one CSV per county, calendar/{fips}.csv.
 
-    {"fips": "13121", "start": "1980-01-01",
-     "aqi":   [int or null, ...]   one entry per day from start to 2025-12-31,
-     "param": "OOPP.M..."          one character per day (O ozone, P PM2.5,
-                                   M PM10, N NO2, C CO, X other, . no data),
-     "smoke": [day_index, ...]}    indexes of smoke-likely days
-    The AQI category is derived from the AQI number in the front end.
+    One row per day with data:  date,aqi,pollutant
+                                2005-08-01,57,Ozone
+    pollutant is the one that set the day's AQI (Ozone, PM2.5, PM10, NO2, CO).
+    Days without data are left out. The front end loads one county at a time.
     """
     cal_dir = OUT / "calendar"
     cal_dir.mkdir(parents=True, exist_ok=True)
-    end = df["date"].max()
-    for fips, d in df.groupby("fips", sort=False):
-        start = d["date"].min()
-        idx = pd.date_range(start, end, freq="D")
-        d = d.set_index("date").reindex(idx)
-        aqi = [None if pd.isna(v) else int(v) for v in d["aqi"]]
-        param = "".join("." if pd.isna(p) else PARAM_CODE.get(p, "X") for p in d["param"])
-        smoke = [i for i, s in enumerate(d["smoke_likely"].fillna(False)) if s]
-        payload = {"fips": fips, "start": start.strftime("%Y-%m-%d"),
-                   "aqi": aqi, "param": param, "smoke": smoke}
-        (cal_dir / f"{fips}.json").write_text(json.dumps(payload, separators=(",", ":")))
+    days = df[["fips", "date", "aqi", "param"]].sort_values(["fips", "date"])
+    for fips, d in days.groupby("fips", sort=False):
+        out = pd.DataFrame({"date": d["date"].dt.strftime("%Y-%m-%d"),
+                            "aqi": d["aqi"].astype(int),
+                            "pollutant": d["param"]})
+        out.to_csv(cal_dir / f"{fips}.csv", index=False)
 
 
 # --------------------------------------------------------------------------- #
@@ -231,6 +223,8 @@ def main() -> None:
     ap.add_argument("--start", type=int, default=1980)
     ap.add_argument("--end", type=int, default=2025)
     ap.add_argument("--skip-download", action="store_true")
+    ap.add_argument("--calendar-only", action="store_true",
+                    help="only write data/processed/calendar/ (county profile files)")
     args = ap.parse_args()
     years = range(args.start, args.end + 1)
 
@@ -240,8 +234,14 @@ def main() -> None:
     print("2/3 Combining")
     df = combine(years)
     print(f"  {len(df):,} county-days, {df['fips'].nunique():,} counties")
-    save_combined(df)
 
+    if args.calendar_only:
+        print("3/3 Writing calendar files to data/processed/calendar/")
+        write_calendars(df)
+        print("Done.")
+        return
+
+    save_combined(df)
     print("3/3 Writing summary files to data/processed/")
     OUT.mkdir(parents=True, exist_ok=True)
     write_counties(df)

@@ -1,0 +1,80 @@
+/* County profile (views 3-5). Uses the theme tokens from styles.css. */
+:root{--pf-ozone:#3a6fc4;--pf-pm25:#4a4a4a;--pf-other:#bdbdbd;--pf-warn:#b45309}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pf-ozone:#6f9ce6;--pf-pm25:#cfc8bd;--pf-other:#6b645b;--pf-warn:#fbbf24}}
+
+#strip{display:none}  /* placeholder from the comparison views; the profile below replaces it */
+
+.profile{margin-top:14px}
+.pf-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pf-top h2{font-size:19px}
+.pf-since{font-size:12px;color:var(--mute)}
+.pf-sub{color:var(--mute);font-size:13px;margin:2px 0 10px}
+
+.pf-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:10px;font-size:13px;color:var(--mute)}
+.pf-ctl label,.pf-field{display:flex;gap:6px;align-items:center}
+.pf-ctl select,.pf-ctl input,.pf-seg button,.pf-mnav button,#pf-fit{font:inherit;font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
+.pf-search input{width:220px}
+.pf-seg{display:inline-flex}
+.pf-seg button{cursor:pointer;border-radius:0}
+.pf-seg button:first-child{border-radius:6px 0 0 6px}
+.pf-seg button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.pf-seg button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.pf-chip{padding:3px 9px;border-radius:12px;background:var(--chipbg);color:var(--ink);cursor:help}
+.pf-chip.warn{background:transparent;border:1px solid var(--pf-warn);color:var(--pf-warn)}
+.pf-ctl :focus-visible,.pf-mnav button:focus-visible,#pf-fit:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.pf-msg{color:var(--pf-warn);font-size:13px;margin:0 0 10px}
+.pf-msg:empty{display:none}
+.pf-msg code{font-size:12px}
+#pf-fit{cursor:pointer;margin-left:6px;color:var(--acc);border-color:var(--acc)}
+
+.pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:820px){.pf-grid{grid-template-columns:1fr}}
+.pf-card{border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.pf-calcard{margin-top:12px}
+.pf-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pf-h h3{font:600 15px/1.2 Georgia,serif;margin:0}
+.pf-task{font-size:12px;color:var(--mute)}
+.pf-note{color:var(--mute);font-size:13px;margin:3px 0 6px}
+.pf-hint{color:var(--mute);font-size:12px;margin:6px 0 0}
+.pf-key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}
+.pf-key .sw,.tip .sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.pf-key .ln{display:inline-block;width:18px;border-top:2px dashed var(--ink);vertical-align:3px;margin-right:5px}
+.pf-fadesw{background:var(--pf-ozone);opacity:.35}
+.pf-rangesw{background:var(--chipbg);border:1px solid var(--acc)}
+.pf-ndsw{border:1px dashed var(--mute)}
+.pf-selsw{border:2.5px solid var(--ink)}
+.pf-mnav{display:flex;gap:4px;align-items:center}
+.pf-mnav button{cursor:pointer;padding:0 8px;line-height:20px}
+
+/* charts */
+.pf-axis text{fill:var(--mute);font-size:11px}
+.pf-axis line{stroke:var(--line)}
+.pf-axis path{stroke:var(--line)}
+.pf-xaxis line{stroke:var(--mute)}
+.pf-base{stroke:var(--mute)}
+.pf-empty{fill:var(--mute);font-size:14px;text-anchor:middle}
+.pf-m{cursor:pointer;outline:none}
+.pf-m .pf-hit{fill:transparent}
+.pf-m:hover .pf-hit,.pf-m:focus-visible .pf-hit{fill:var(--chipbg)}
+.pf-out{fill:none;stroke:var(--ink);stroke-width:2}
+.pf-ml{fill:var(--mute);font-size:12px;text-anchor:middle}
+.pf-m.on .pf-ml{fill:var(--ink);font-weight:700}
+.pf-nd{fill:var(--mute);font-size:10px;text-anchor:middle}
+.pf-range{fill:var(--chipbg)}
+.pf-fade{fill:var(--panel);opacity:.62;pointer-events:none}
+.pf-gap{fill:var(--mute);font-size:14px;text-anchor:middle}
+.pf-bl{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}
+.pf-bltext,.pf-live{fill:var(--ink);font-size:11px;font-weight:600;paint-order:stroke;stroke:var(--panel);stroke-width:3px}
+.pf-hov line{stroke:var(--ink);stroke-width:1;stroke-dasharray:2 2}
+.pf-hov circle{fill:var(--panel);stroke:var(--ink);stroke-width:1.5}
+.pf-brush .selection{fill:none;stroke:var(--acc);stroke-width:1.5}
+.pf-brush .handle{fill:var(--acc);opacity:.0}
+.pf-brush .handle:hover{opacity:.35}
+.pf-cday{fill:var(--mute);font-size:11px;text-anchor:middle}
+.pf-cyear{fill:var(--mute);text-anchor:end}
+.pf-ccount{fill:var(--mute);text-anchor:middle}
+.pf-ccount.on{fill:var(--ink);font-weight:700}
+.pf-day{stroke:rgba(0,0,0,.12);stroke-width:.5;cursor:pointer}
+.pf-day.nd{stroke:var(--line);stroke-dasharray:2 2;cursor:default}
+.pf-day:not(.nd):hover{stroke:var(--ink);stroke-width:1.5}
+.pf-day.sel{stroke:var(--ink);stroke-width:3}
