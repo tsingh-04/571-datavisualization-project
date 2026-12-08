@@ -46,3 +46,28 @@ select option:disabled{color:var(--mute)}
 .strip{margin-top:14px;border:1px dashed var(--mute);border-radius:10px;padding:10px 14px;color:var(--mute)}
 .strip strong{color:var(--ink)}
 .flt input[type=number]{width:4.5em}
+
+/* Shared AQI legend for interpreting daily air quality categories */
+.shared-aqi-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 12px 0;
+  font-size: 12px;
+  color: var(--mute);
+}
+
+.shared-aqi-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.shared-aqi-legend i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}

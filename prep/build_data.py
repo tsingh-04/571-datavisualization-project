@@ -32,7 +32,7 @@ OUT = ROOT / "data" / "processed"
 URL = "https://aqs.epa.gov/aqsweb/airdata/daily_aqi_by_county_{year}.zip"
 
 UNHEALTHY = 100          # a day is unhealthy when AQI > 100
-WORST_N = 500            # rows kept for the worst-days list
+WORST_N = 100            # maximum ranked events retained per year and filter combination
 SMOKE_MIN_COUNTIES = 10  # smoke-likely: >= this many counties at PM2.5 AQI > 100 that day
 SMOKE_MONTHS = range(5, 11)  # May-October
 
@@ -143,14 +143,50 @@ def write_county_year(df: pd.DataFrame) -> None:
               .add_prefix("unhealthy_")
               .reset_index())
     g = g.merge(by_pol, on=["fips", "year"], how="left").fillna(0)
+    
+    # calculate individual unhealthy-day counts for PM10, NO2, and CO
+    by_individual = (
+        df[df["unhealthy"]]
+        .pivot_table(
+            index=["fips", "year"],
+            columns="param",
+            values="aqi",
+            aggfunc="size",
+            fill_value=0
+        )
+        .reindex(columns=["PM10", "NO2", "CO"], fill_value=0)
+        .rename(columns={
+            "PM10": "unhealthy_pm10",
+            "NO2": "unhealthy_no2",
+            "CO": "unhealthy_co"
+        })
+        .reset_index()
+    )
+
+    # merge individual pollutant counts into county-year summary
+    g = g.merge(
+        by_individual,
+        on=["fips", "year"],
+        how="left"
+    ).fillna(0)
+   
     g["days_in_year"] = days_in_year(g["year"])
     g["completeness"] = (g["days_reported"] / g["days_in_year"]).round(3)
     g["pct_unhealthy"] = (100 * g["unhealthy_days"] / g["days_reported"]).round(2)
-    int_cols = ["unhealthy_days", "unhealthy_ozone", "unhealthy_pm25", "unhealthy_other"]
+    # ensure all unhealthy-day counts stored as integers
+    int_cols = [
+        "unhealthy_days",
+        "unhealthy_ozone",
+        "unhealthy_pm25",
+        "unhealthy_other",
+        "unhealthy_pm10",
+        "unhealthy_no2",
+        "unhealthy_co"
+    ]
     g[int_cols] = g[int_cols].astype(int)
     g.to_csv(OUT / "county_year.csv", index=False)
 
-    # State average = mean of county percentages (as in the Deliverable 2 mockup).
+    # state average = mean of county percentages
     s = (g.assign(state_code=g["fips"].str[:2])
            .groupby(["state_code", "year"])
            .agg(state_avg_pct_unhealthy=("pct_unhealthy", "mean"),
@@ -178,18 +214,49 @@ def write_county_month(df: pd.DataFrame) -> None:
 
 
 def select_worst(df: pd.DataFrame) -> pd.DataFrame:
-    """Rows for the worst-days list: the WORST_N highest days overall, per defining
-    pollutant, and among smoke-likely days. Keeping each group separately means the
-    pollutant and smoke filters rank within the filter instead of filtering a list that
-    only holds one kind of day (PM10 dust events dwarf every other pollutant).
-    Ranked on the uncapped AQI: after the 0-500 cap hundreds of days tie at 500."""
-    cols = ["fips", "state", "county", "date", "aqi", "aqi_raw", "category", "param", "smoke_likely"]
-    parts = [df.nlargest(WORST_N, "aqi_raw")]
-    parts += [g.nlargest(WORST_N, "aqi_raw") for _, g in df.groupby("param")]
-    parts.append(df[df["smoke_likely"]].nlargest(WORST_N, "aqi_raw"))
-    w = pd.concat(parts).drop_duplicates(["fips", "date"])
-    return w.sort_values("aqi_raw", ascending=False)[cols]
+    """Retain the highest AQI events per year and filter combination.
 
+    Supports accurate ranking across selected year ranges,
+    individual pollutants, and smoke-likely events.
+    """
+    cols = [
+        "fips", "state", "county", "date", "aqi",
+        "aqi_raw", "category", "param", "smoke_likely"
+    ]
+
+    parts = []
+
+    # rank by uncapped AQI with consistent tie-breaking
+    def top_events(group):
+        return group.sort_values(
+            ["aqi_raw", "date", "fips"],
+            ascending=[False, True, True]
+        ).head(WORST_N)
+
+    # retain highest AQI events for each year
+    for _, yearly in df.groupby("year"):
+        parts.append(top_events(yearly))
+
+        # retain highest events for each pollutant within the year
+        for _, pollutant in yearly.groupby("param"):
+            parts.append(top_events(pollutant))
+
+        # retain highest smoke-likely events within the year
+        smoke = yearly[yearly["smoke_likely"]]
+
+        if not smoke.empty:
+            parts.append(top_events(smoke))
+
+            # support combined smoke-likely and pollutant filters
+            for _, pollutant in smoke.groupby("param"):
+                parts.append(top_events(pollutant))
+
+    w = pd.concat(parts).drop_duplicates(["fips", "date"])
+
+    return w.sort_values(
+        ["aqi_raw", "date", "fips"],
+        ascending=[False, True, True]
+    )[cols]
 
 def write_worst_days(df: pd.DataFrame) -> None:
     """Worst-days list (view 2)."""
@@ -225,6 +292,12 @@ def main() -> None:
     ap.add_argument("--skip-download", action="store_true")
     ap.add_argument("--calendar-only", action="store_true",
                     help="only write data/processed/calendar/ (county profile files)")
+    # allow annual summaries to be regenerated independently
+    ap.add_argument("--county-year-only", action="store_true",
+                    help="only write county-year and state-year summaries")
+   # allow worst-days data to be regenerated independently
+    ap.add_argument("--worst-days-only", action="store_true",
+                    help="only write the worst-days summary")
     args = ap.parse_args()
     years = range(args.start, args.end + 1)
 
@@ -241,6 +314,22 @@ def main() -> None:
         print("Done.")
         return
 
+    # regenerate annual summaries without modifying other processed datasets
+    if args.county_year_only:
+        print("3/3 Writing county-year and state-year summaries")
+        OUT.mkdir(parents=True, exist_ok=True)
+        write_county_year(df)
+        print("Done.")
+        return
+
+    # regenerate ranked extreme events without modifying other datasets
+    if args.worst_days_only:
+        print("3/3 Writing worst-days summary")
+        OUT.mkdir(parents=True, exist_ok=True)
+        write_worst_days(df)
+        print("Done.")
+        return
+    
     save_combined(df)
     print("3/3 Writing summary files to data/processed/")
     OUT.mkdir(parents=True, exist_ok=True)

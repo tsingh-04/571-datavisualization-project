@@ -166,6 +166,16 @@ const TEMPLATE = `
 function mount() {
   const root = $("profile");
   root.innerHTML = TEMPLATE;
+  
+  // move shared dashboard controls to top of page
+  const sharedControls = $("shared-controls");
+  const controls = root.querySelector(".pf-ctl");
+
+  if (sharedControls && controls) {
+    sharedControls.appendChild(controls);
+    controls.setAttribute("aria-label", "Shared dashboard controls");
+  }
+
   const yearOpts = YEARS.map(y => "<option>" + y + "</option>").join("");
   ["pf-y0", "pf-y1", "pf-b0", "pf-b1"].forEach(id => { $(id).innerHTML = yearOpts; });
   $("pf-counties").innerHTML = Array.from(byPlace.keys()).map(p => "<option value=\"" + esc(p) + "\">").join("");
@@ -248,18 +258,33 @@ function lastYearWithData() {
 const announceCounty = () => window.dispatchEvent(new CustomEvent("aqi:select", {detail: {fips: st.fips, year: lastYearWithData(), source: "profile"}}));
 const announceFilters = () => window.dispatchEvent(new CustomEvent("aqi:filters", {detail: {year0: st.y0, year1: st.y1, pollutant: st.pol, source: "profile"}}));
 
-// Selection made in another view (comparison map, worst-days list)
+// synchronize county and date selections received from comparison views
 window.addEventListener("aqi:select", e => {
   const d = e.detail || {};
+
   if (d.source === "profile" || !d.fips || !counties.size) return;
+
+  const previousYear0 = st.y0;
+  const previousYear1 = st.y1;
+
   st.date = d.date || null;
-  if (d.date) {                                            // open the calendar on that day, inside the year range
+
+  // open calendar on selected date and include its year
+  if (d.date) {
     const y = +d.date.slice(0, 4);
+
     st.month = +d.date.slice(5, 7);
+
     if (y < st.y0) st.y0 = y;
     if (y > st.y1) st.y1 = y;
   }
+
   setCounty(d.fips);
+
+  // Notify comparison views if the selected year range changes.
+  if (st.y0 !== previousYear0 || st.y1 !== previousYear1) {
+    announceFilters();
+  }
 });
 
 /* ---------- render ---------- */
