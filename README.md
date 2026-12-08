@@ -94,6 +94,12 @@ python3 -m http.server 8000
 
 The county profile needs `data/processed/calendar/`, which is not committed: run `python prep/build_data.py --calendar-only` once first (see above). See `app/README.md` for the views and how they link.
 
+**Website.** `.github/workflows/pages.yml` builds the calendar files and
+deploys the dashboard to GitHub Pages on every push to `main`
+(<https://tsingh-04.github.io/571-datavisualization-project/>). Pull requests
+run the same build without deploying. A repo admin turns it on once:
+Settings → Pages → Source: GitHub Actions.
+
 ## Team
 
 _TODO: names and who built which views._
